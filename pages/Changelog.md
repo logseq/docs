@@ -1,3 +1,22 @@
+## Beta 2.0.4
+id:: 8cd5ae81-e41e-4784-9a98-bc342d58fbb7
+Desktop downloads: <https://github.com/logseq/logseq/releases>
+	- [[Features]]
+		- **Create access tokens for self-hosted graphs.** Graph owners can create, list, and revoke graph-scoped personal access tokens in Settings.
+	- [[Thanks]]
+		- Thanks to [@prithvihv](https://github.com/prithvihv), [@VictorVow](https://github.com/VictorVow), and [@yuk1-kondo](https://github.com/yuk1-kondo) for their fixes and translations. Thanks to everyone who reported issues and tested this beta.
+	- [[Enhancement]]
+		- **Open downloaded graphs sooner.** Logseq switches to a downloaded graph before rebuilding its search index and keeps temporary download graphs out of the graph switcher.
+		- **Reuse the password for encrypted graphs.** Electron saves the password in its Keychain entry and reuses it for other downloads on the same account. Press Enter or click Submit to unlock a graph.
+		- **Fill gaps in Japanese translations.** More editor, graph, and publishing controls are now available in Japanese.
+	- [[Fixed issues]]
+		- **Preserve block structure during sync.** Keep child blocks moved by a merge and retain the graph snapshots needed for incremental checksum validation.
+		- **Apply the preferred date format to all journal headings.** Changing the date format updates existing journal headings and preserves journal links.
+		- **Open pages that contain Markdown links to `#`.** Bare-anchor links now keep their labels and no longer crash the page.
+		- **Fix responsive images on published pages.** Pages use successfully uploaded image variants and report their actual widths so browsers can choose an appropriate size.
+		- **Improve password-protected publishing.** Keep the unlock dialog open when a password submission is rejected.
+		- **Fix CLI output and shell completion.** Block and property creation return the correct IDs, and zsh completion escapes text correctly.
+
 ## Beta 2.0.3
 id:: 08f19461-830b-4e6d-9a97-7ca21ba16c22
 Desktop downloads: <https://github.com/logseq/logseq/releases>
