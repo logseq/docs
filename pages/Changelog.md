@@ -6,7 +6,7 @@ Desktop downloads: <https://github.com/logseq/logseq/releases>
 	- [[Thanks]]
 		- Thanks to [@prithvihv](https://github.com/prithvihv), [@VictorVow](https://github.com/VictorVow), and [@yuk1-kondo](https://github.com/yuk1-kondo) for their fixes and translations. Thanks to everyone who reported issues and tested this beta.
 	- [[Enhancement]]
-		- **Open downloaded graphs sooner.** Logseq switches to a downloaded graph before rebuilding its search index and keeps temporary download graphs out of the graph switcher.
+		- **Open downloaded graphs sooner.** Logseq opens the graph while attachments download in the background and rebuilds the search index after switching. Temporary download graphs stay out of the graph switcher. If you switch away, Logseq fetches any remaining attachments when you reopen the graph.
 		- **Reuse the password for encrypted graphs.** Electron saves the password in its Keychain entry and reuses it for other downloads on the same account. Press Enter or click Submit to unlock a graph.
 		- **Fill gaps in Japanese translations.** More editor, graph, and publishing controls are now available in Japanese.
 	- [[Fixed issues]]
