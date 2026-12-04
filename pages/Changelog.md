@@ -15,7 +15,10 @@ Desktop downloads: <https://github.com/logseq/logseq/releases>
 		- **Open pages that contain Markdown links to `#`.** Bare-anchor links now keep their labels and no longer crash the page.
 		- **Fix responsive images on published pages.** Pages use successfully uploaded image variants and report their actual widths so browsers can choose an appropriate size.
 		- **Improve password-protected publishing.** Keep the unlock dialog open when a password submission is rejected.
-		- **Fix CLI output and shell completion.** Block and property creation return the correct IDs, and zsh completion escapes text correctly.
+		- **Sync upgraded journals.** Recover missing creation timestamps from existing modification timestamps and keep journal migrations in sync across devices.
+		- **Stop repeating rejected block-order repairs.** Logseq rolls back the rejected repair and keeps later edits.
+		- **Preserve references in encrypted graphs.** Deleting content through the API checks what will actually be removed, including comment replies.
+		- **Fix CLI output and shell completion.** Block and property creation return the correct IDs, and zsh completion escapes text correctly. Inserting a sibling after an untitled block preserves the original block.
 
 ## Beta 2.0.3
 id:: 08f19461-830b-4e6d-9a97-7ca21ba16c22
