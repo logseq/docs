@@ -6,7 +6,7 @@ Desktop downloads: <https://github.com/logseq/logseq/releases>
 	- [[Thanks]]
 		- Thanks to [@prithvihv](https://github.com/prithvihv), [@VictorVow](https://github.com/VictorVow), and [@yuk1-kondo](https://github.com/yuk1-kondo) for their fixes and translations. Thanks to everyone who reported issues and tested this beta.
 	- [[Enhancement]]
-		- **Open downloaded graphs sooner.** Logseq opens the graph while attachments download in the background and rebuilds the search index after switching. Temporary download graphs stay out of the graph switcher. If you switch away, Logseq fetches any remaining attachments when you reopen the graph.
+		- **Open downloaded graphs sooner.** Logseq opens the graph while up to four attachments download at a time in the background. It rebuilds the search index after switching. Temporary download graphs stay out of the graph switcher. If you switch away, Logseq fetches any remaining attachments when you reopen the graph.
 		- **Reuse the password for encrypted graphs.** Electron saves the password in its Keychain entry and reuses it for other downloads on the same account. Press Enter or click Submit to unlock a graph.
 		- **Fill gaps in Japanese translations.** More editor, graph, and publishing controls are now available in Japanese.
 	- [[Fixed issues]]
@@ -15,7 +15,10 @@ Desktop downloads: <https://github.com/logseq/logseq/releases>
 		- **Open pages that contain Markdown links to `#`.** Bare-anchor links now keep their labels and no longer crash the page.
 		- **Fix responsive images on published pages.** Pages use successfully uploaded image variants and report their actual widths so browsers can choose an appropriate size.
 		- **Improve password-protected publishing.** Keep the unlock dialog open when a password submission is rejected.
-		- **Fix CLI output and shell completion.** Block and property creation return the correct IDs, and zsh completion escapes text correctly.
+		- **Sync upgraded journals.** Recover missing creation timestamps from existing modification timestamps and keep journal migrations in sync across devices.
+		- **Stop repeating rejected block-order repairs.** Logseq rolls back the rejected repair and keeps later edits.
+		- **Preserve references in encrypted graphs.** Deleting content through the API checks what will actually be removed, including comment replies.
+		- **Fix CLI output and shell completion.** Block and property creation return the correct IDs, and zsh completion escapes text correctly. Inserting a sibling after an untitled block preserves the original block.
 
 ## Beta 2.0.3
 id:: 08f19461-830b-4e6d-9a97-7ca21ba16c22
