@@ -17,7 +17,6 @@ Desktop downloads: <https://github.com/logseq/logseq/releases>
 		- **Improve password-protected publishing.** Keep the unlock dialog open when a password submission is rejected.
 		- **Sync upgraded journals.** Recover missing creation timestamps from existing modification timestamps and keep journal migrations in sync across devices.
 		- **Stop repeating rejected block-order repairs.** Logseq rolls back the rejected repair and keeps later edits.
-		- **Simplify the sync indicator.** The indicator focuses on current sync activity. Failed sync changes are still available for recovery and are reported by the CLI.
 		- **Preserve references in encrypted graphs.** Deleting content through the API checks what will actually be removed, including comment replies.
 		- **Fix CLI output and shell completion.** Block and property creation return the correct IDs, and zsh completion escapes text correctly. Inserting a sibling after an untitled block preserves the original block.
 
