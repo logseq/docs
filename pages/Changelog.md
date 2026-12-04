@@ -6,7 +6,7 @@ Desktop downloads: <https://github.com/logseq/logseq/releases>
 	- [[Thanks]]
 		- Thanks to [@prithvihv](https://github.com/prithvihv), [@VictorVow](https://github.com/VictorVow), and [@yuk1-kondo](https://github.com/yuk1-kondo) for their fixes and translations. Thanks to everyone who reported issues and tested this beta.
 	- [[Enhancement]]
-		- **Open downloaded graphs sooner.** Logseq opens the graph while attachments download in the background and rebuilds the search index after switching. Temporary download graphs stay out of the graph switcher. If you switch away, Logseq fetches any remaining attachments when you reopen the graph.
+		- **Open downloaded graphs sooner.** Logseq opens the graph while up to four attachments download at a time in the background. It rebuilds the search index after switching. Temporary download graphs stay out of the graph switcher. If you switch away, Logseq fetches any remaining attachments when you reopen the graph.
 		- **Reuse the password for encrypted graphs.** Electron saves the password in its Keychain entry and reuses it for other downloads on the same account. Press Enter or click Submit to unlock a graph.
 		- **Fill gaps in Japanese translations.** More editor, graph, and publishing controls are now available in Japanese.
 	- [[Fixed issues]]
@@ -17,6 +17,7 @@ Desktop downloads: <https://github.com/logseq/logseq/releases>
 		- **Improve password-protected publishing.** Keep the unlock dialog open when a password submission is rejected.
 		- **Sync upgraded journals.** Recover missing creation timestamps from existing modification timestamps and keep journal migrations in sync across devices.
 		- **Stop repeating rejected block-order repairs.** Logseq rolls back the rejected repair and keeps later edits.
+		- **Simplify the sync indicator.** The indicator focuses on current sync activity. Failed sync changes are still available for recovery and are reported by the CLI.
 		- **Preserve references in encrypted graphs.** Deleting content through the API checks what will actually be removed, including comment replies.
 		- **Fix CLI output and shell completion.** Block and property creation return the correct IDs, and zsh completion escapes text correctly. Inserting a sibling after an untitled block preserves the original block.
 
