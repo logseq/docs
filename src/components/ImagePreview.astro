@@ -1,0 +1,21 @@
+<dialog class="preview" aria-label="Screenshot">
+  <button type="button" aria-label="Close screenshot"><img alt="" /></button>
+</dialog>
+<script>
+  const viewer = document.querySelector<HTMLDialogElement>("dialog.preview")!;
+  const preview = viewer.querySelector("img")!;
+  viewer.addEventListener("click", () => viewer.close());
+  for (const image of document.querySelectorAll<HTMLImageElement>(".docs-content p > img")) {
+    const trigger = document.createElement("button");
+    trigger.type = "button";
+    trigger.className = "zoom-shot";
+    trigger.setAttribute("aria-label", "Enlarge screenshot. " + image.alt);
+    image.replaceWith(trigger);
+    trigger.append(image);
+    trigger.addEventListener("click", () => {
+      preview.src = image.src;
+      preview.alt = image.alt;
+      viewer.showModal();
+    });
+  }
+</script>

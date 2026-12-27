@@ -1,0 +1,9 @@
+---
+import { base } from "../guide.json";
+interface Props { file: string; label: string }
+const {file, label} = Astro.props;
+const url = base + "/media/" + file;
+---
+<figure class="demo">
+  <video controls playsinline preload="none" poster={url + ".webp"} src={url + ".mp4"} aria-label={label}></video>
+</figure>

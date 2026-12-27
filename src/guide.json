@@ -1,0 +1,38 @@
+{
+  "site": "https://docs.logseq.com",
+  "base": "/db",
+  "popular": [
+    "start/links",
+    "manage/backup"
+  ],
+  "groups": [
+    {
+      "label": "First steps",
+      "directory": "start",
+      "icon": "book",
+      "color": "#117772",
+      "description": "Write in a journal, follow a link and finish a task."
+    },
+    {
+      "label": "Organise notes",
+      "directory": "organize",
+      "icon": "tags",
+      "color": "#3272AA",
+      "description": "Group recordings, add fields and filter the results."
+    },
+    {
+      "label": "Daily routines",
+      "directory": "practice",
+      "icon": "calendar",
+      "color": "#985E16",
+      "description": "Set deadlines, reuse a checklist and practise recall."
+    },
+    {
+      "label": "Graph and files",
+      "directory": "manage",
+      "icon": "database",
+      "color": "#745AB8",
+      "description": "Back up, restore, export and sync a graph."
+    }
+  ]
+}
