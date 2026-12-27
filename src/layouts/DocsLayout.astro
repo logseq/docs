@@ -89,14 +89,15 @@ const showFilter = countLinks(sidebar) >= 12;
 
 // Below xl the On this page bar's own borders separate the header from the
 // content, so the header rule only draws where that bar is hidden.
-const hasMobileToc = headings !== false && headings.length > 0;
+const isGuideHome = entryId === "index";
+const hasMobileToc = !isGuideHome && headings !== false && headings.length > 0;
 const hasHeader = Astro.slots.has("header");
 const hasSidebar = Astro.slots.has("sidebar");
 const hasToc = Astro.slots.has("toc");
 const hasPageTitle = Astro.slots.has("page-title");
 const hasContentFooter = Astro.slots.has("content-footer");
 const hasPagination = Astro.slots.has("pagination");
-const showToc = headings !== false && (hasToc || headings.length > 0);
+const showToc = !isGuideHome && headings !== false && (hasToc || headings.length > 0);
 ---
 
 <BaseLayout title={title} description={description} noindex={noindex || draft} markdownUrl={markdownUrl} socialImage={socialImage} socialImageAlt={socialImageAlt} locale={locale} lastUpdated={lastUpdated} head={head} collection={collection} entryId={entryId}>
@@ -114,7 +115,7 @@ const showToc = headings !== false && (hasToc || headings.length > 0);
               text readers reach it before the sidebar; `order-first` keeps
               the sidebar on the left. */}
           <main id="main-content" tabindex="-1" transition:name="nb-content" class="flex-1 min-w-0">
-            <div class="mx-auto max-w-(--nb-content-max) px-4 md:px-6 pt-6 pb-12">
+            <div class:list={["mx-auto px-4 md:px-6 pt-6 pb-12", isGuideHome ? "max-w-4xl" : "max-w-(--nb-content-max)"]}>
               {versionStatus?.isDeprecated && (
                 <Banner
                   variant="caution"
@@ -142,16 +143,16 @@ const showToc = headings !== false && (hasToc || headings.length > 0);
                     {description && (
                       <p class="text-base leading-7 sm:text-lg sm:leading-7 text-muted-foreground mt-2 mb-2 [text-wrap:pretty]">{description}</p>
                     )}
-                    <PageActions markdownUrl={markdownUrl} lastUpdated={lastUpdated} class={description ? undefined : "mt-3"}>
+                    {!isGuideHome && <PageActions markdownUrl={markdownUrl} lastUpdated={lastUpdated} class={description ? undefined : "mt-3"}>
                       {capabilities.mcpUrl && <ConnectMcp />}
-                    </PageActions>
+                    </PageActions>}
                     </div>
                     {hasMobileToc && (
                       <div class="border-border bg-background/95 supports-[backdrop-filter]:bg-background/80 sticky top-(--nb-header-height) z-20 -mx-4 mt-3 mb-6 border-y px-4 py-2 backdrop-blur md:-mx-6 md:px-6 xl:hidden">
                         <MobileTOC headings={headings} />
                       </div>
                     )}
-                    {(markdownUrl || audience === "human") && (
+                    {!isGuideHome && (markdownUrl || audience === "human") && (
                       audience === "human" ? (
                         <div class="mt-3 mb-6 flex items-center gap-3" role="none">
                           <div class="h-px flex-1 bg-border"></div>
@@ -165,7 +166,7 @@ const showToc = headings !== false && (hasToc || headings.length > 0);
                     {!description && !markdownUrl && audience !== "human" && <div class="mb-4" />}
                   </Fragment>
                 )}
-                <article class="docs-content max-w-none" data-guide-home={entryId === "index" ? "" : undefined}>
+                <article class="docs-content max-w-none" data-guide-home={isGuideHome ? "" : undefined}>
                   <slot />
                 </article>
                 <ImagePreview />

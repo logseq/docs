@@ -1,6 +1,5 @@
 :root { --tide: #006e69; }
 [data-mode="dark"] { --tide: #79dcd1; }
-.db-label { color: var(--tide); }
 .docs-content a:not([class]), .docs-content figcaption a { color: var(--tide); text-underline-offset: 4px; }
 .docs-content video, .docs-content p > img {
   display:block;
@@ -13,19 +12,25 @@
 .docs-content figure.demo { margin: 1.6rem 0 .5rem; }
 .docs-content figure.demo + p { margin-top: .5rem; font-size: .875rem; }
 .docs-content li + li { margin-top: .5em; }
-.docs-content[data-guide-home] ul { list-style: none; padding: 0; }
-.docs-content[data-guide-home] li { margin: 0; padding: .55rem 0; border-bottom: 1px solid var(--color-border); }
-.docs-content[data-guide-home] li a { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; text-decoration:none; font-weight:550; }
-.docs-content[data-guide-home] li a::after { content: "→"; font-weight:400; }
-.docs-content[data-guide-home] li a:hover { text-decoration: underline; }
-.docs-content[data-guide-home] ul:first-of-type {
-  background:color-mix(in srgb, var(--tide) 6%, transparent);
-  padding:.5rem 1.25rem;
-  border-radius:1rem;
+.docs-content[data-guide-home] > ul {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  list-style: none;
+  padding: 0;
+  column-gap: 2rem;
 }
-.docs-content[data-guide-home] ul:first-of-type li { font-size:.94rem; line-height:1.5; padding:1rem 0; }
-.docs-content[data-guide-home] ul:first-of-type a { font-size:1.08rem; margin-bottom: .25rem; }
-.docs-content[data-guide-home] ul:first-of-type li:last-child { border:0; }
+.docs-content[data-guide-home] > ul li { margin: 0; padding: 0; border-bottom: 1px solid var(--color-border); }
+.docs-content[data-guide-home] > ul a {
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  padding:.65rem 0;
+  gap:1rem;
+  text-decoration:none;
+  font-weight:500;
+}
+.docs-content[data-guide-home] > ul a::after { content: "→"; font-weight:400; }
+.docs-content[data-guide-home] > ul a:hover { text-decoration: underline; }
 .docs-content .zoom-shot { cursor:zoom-in; display:block; max-width:100%; width:fit-content; }
 .docs-content .zoom-shot img { width:100%; max-width:27rem; border:1px solid #78969850; border-radius:12px; }
 dialog.preview { margin:auto; border:0; padding:0; background:transparent; max-width:96vw; max-height:96vh; border-radius:12px; }

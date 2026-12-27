@@ -1,0 +1,42 @@
+---
+import { base } from "../guide.json";
+import Demo from "./Demo.astro";
+
+const lessons = [
+  ["Create a local graph", "start/graph"],
+  ["Link a journal entry to a page", "start/links"],
+  ["Turn a reminder into a task", "start/tasks"],
+];
+---
+<div class="first-lesson">
+  <div>
+    <Demo file="link" label="Link a journal entry to Harbour sounds" />
+    <a href={base + "/media/link.mp4"}>Journal to project page · 0:14 · MP4</a>
+  </div>
+  <div>
+    <h2>Try it in your journal</h2>
+    <ol>
+      {lessons.map(([title, path]) => <li><a href={base + "/" + path + "/"}>{title}</a></li>)}
+    </ol>
+  </div>
+</div>
+<style>
+  .first-lesson {
+    margin: 1.5rem 0 1rem;
+    display: grid;
+    align-items: center;
+    gap: 1.25rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    border-radius: 1rem;
+    background: color-mix(in srgb, var(--tide) 7%, transparent);
+    padding: clamp(1rem, 2vw, 1.5rem);
+  }
+  .first-lesson :global(figure.demo) { margin: 0; }
+  .first-lesson div > a { display: inline-block; margin-top: .5rem; font-size: .825rem; }
+  .first-lesson h2 { font-size: 1.25rem; line-height: 1.35; margin: 0 0 .6rem; }
+  .first-lesson ol { padding-left: 1.5rem; margin: 0; }
+  .first-lesson li { padding: .3rem 0 .3rem .2rem; margin: 0; }
+  .first-lesson li::marker { color: var(--tide); font-variant-numeric: tabular-nums; }
+  .first-lesson li a { display: block; font-weight: 550; text-decoration: none; }
+  .first-lesson li a:hover { text-decoration: underline; }
+</style>

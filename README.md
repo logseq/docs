@@ -1,4 +1,4 @@
-# Logseq DB field guide
+# logseq field guide
 
 Read the [guide](https://logseq.github.io/docs/db/) or inspect the [Handbook catalog](https://docs.logseq.com/db/handbooks.edn).
 The existing Pages domain redirects the GitHub URL to docs.logseq.com.
@@ -26,3 +26,7 @@ Build from a clean checkout of `db` with `npm ci && npm test`. Clone `gh-pages` 
 After GitHub Pages finishes, follow the GitHub URL above and check a nested article, a video, search and the catalog from a different origin. For native verification, run the Logseq UI's `handbook_data_test.exe` with the downloaded EDN file.
 
 Built with [Cloudflare Nimbus](https://github.com/cloudflare/nimbus). See LICENSE-NIMBUS for the starter license.
+
+## Source material
+
+[Guide coverage](COVERAGE.md) maps the earlier English site to these tutorials. The five example downloads link to the original exports at the pinned revision. The numbered and `ps-` demonstrations come from [the same revision](https://github.com/logseq/docs/tree/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/videos) with local poster frames. The journal, task, field and filter clips use a disposable local graph. Keep recordings silent and supply the steps as text alongside each video.

@@ -5,8 +5,8 @@ import { groups, site, base } from "./src/guide.json";
 
 const config = defineNimbusConfig({
   site,
-  title: "Logseq DB",
-  description: "A field guide to Logseq DB graphs, from a first journal entry to a working project.",
+  title: "logseq",
+  description: "A field guide to logseq graphs, from a first journal entry to a working project.",
   locale: "en",
   agents: { discovery: false },
   github: "https://github.com/logseq/docs/tree/db",

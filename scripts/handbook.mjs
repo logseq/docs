@@ -7,7 +7,7 @@ const { site, base, groups, popular } = guide;
 const prefix = base + "/";
 const page = key => load(readFileSync("dist/" + key + "index.html"));
 const home = page("");
-const navigation = home("a[href]").toArray().map(a => home(a).attr("href"));
+const navigation = home("#desktop-sidebar a[href]").toArray().map(a => home(a).attr("href"));
 const keys = new Set();
 const references = new Set(popular);
 
@@ -63,7 +63,7 @@ function edn(value) {
   return "{" + Object.entries(value).map(([k,v]) => ":" + k + " " + edn(v)).join(" ") + "}";
 }
 
-writeFileSync("dist/handbooks.edn", edn({ title: "Logseq Handbook", "popular-topics": popular, children }) + "\n");
+writeFileSync("dist/handbooks.edn", edn({ title: "logseq Handbook", "popular-topics": popular, children }) + "\n");
 console.log("Built " + keys.size + " Handbook topics");
 
 const linked = new Set(home("article a[href]").toArray().map(a => home(a).attr("href")));

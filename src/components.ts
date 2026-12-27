@@ -13,7 +13,9 @@ import { Step, Steps } from "./components/ui/steps";
 import { Tabs, TabItem } from "./components/ui/tabs";
 
 import Demo from "./components/Demo.astro";
+import FirstLesson from "./components/FirstLesson.astro";
 export const components = {
+  FirstLesson,
   Demo,
   Aside,
   Card,

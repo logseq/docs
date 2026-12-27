@@ -33,6 +33,27 @@
       "icon": "database",
       "color": "#745AB8",
       "description": "Back up, restore, export and sync a graph."
+    },
+    {
+      "label": "Reference",
+      "directory": "reference",
+      "icon": "book",
+      "color": "#12685B",
+      "description": "Compare graph types and look up editor commands."
+    },
+    {
+      "label": "Apps and automation",
+      "directory": "tools",
+      "icon": "terminal",
+      "color": "#6C569A",
+      "description": "Publish, extend logseq and work from a terminal."
+    },
+    {
+      "label": "Example graphs",
+      "directory": "examples",
+      "icon": "folder",
+      "color": "#A04B35",
+      "description": "Explore five graphs with sample notes and files."
     }
   ]
 }
