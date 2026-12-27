@@ -25,6 +25,14 @@ Search for `Recording` and open the tag itself. Check the **Name** column for bo
 
 If you land in a journal, you opened a matching block. Go back to search and choose the tag result. Click a name in its table to inspect the original note.
 
+## Remove a tag from one note
+
+Open the tag picker on **Ferry horn** and remove **Recording** from that block. Check the table again. **Pier at dawn** remains and **Ferry horn** still exists in its journal. Add the tag back before continuing.
+
+## Set up the collection
+
+Open **Recording** and use the menu by the tag title to add a description of what belongs here. Under **Tag properties**, put the fields you fill in most often first. If another tag needs the same fields, [set its parent](https://docs.logseq.com/db/reference/schema/).
+
 To record which microphone you used, [add a property](https://docs.logseq.com/db/organize/properties/).
 
 Source: https://docs.logseq.com/db/organize/tags/index.mdx

@@ -35,6 +35,7 @@ Each guide includes a short video and a graph you can download. Try the steps in
 - [Attach an audio file](https://docs.logseq.com/db/organize/assets/)
 - [Keep a quote linked to its PDF](https://docs.logseq.com/db/organize/pdf/)
 - [Write and check a query](https://docs.logseq.com/db/organize/syntax/)
+- [Check five queries against a reading log](https://docs.logseq.com/db/organize/recipes/)
 
 ## Plan and review
 

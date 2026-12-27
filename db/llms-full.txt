@@ -36,6 +36,7 @@ Each guide includes a short video and a graph you can download. Try the steps in
 - [Attach an audio file](https://docs.logseq.com/db/organize/assets/)
 - [Keep a quote linked to its PDF](https://docs.logseq.com/db/organize/pdf/)
 - [Write and check a query](https://docs.logseq.com/db/organize/syntax/)
+- [Check five queries against a reading log](https://docs.logseq.com/db/organize/recipes/)
 
 ## Plan and review
 
@@ -156,6 +157,12 @@ Click the circle and choose **Done**. The circle turns green and gains a check m
 
 Packed the wrong recorder? Click the green check and choose **Todo** to reopen the task.
 
+## Check a task’s history
+
+For longer work, use **Backlog** for later, **Doing** while you work and **In Review** when someone needs to check the result. Choose **Canceled** if the work is no longer needed. The **Status** property page lets you configure choices. For a team-specific workflow, [add choices on a child tag](https://docs.logseq.com/db/reference/schema/).
+
+Turn on **Settings → Editor → Show task history**. Change **Todo** to **Doing**, wait a few seconds, then choose **Done**. Click the elapsed time beside the task to inspect its status changes. You can turn the setting off again if loading large pages slows down.
+
 To collect the notes for this trip, [link them to a project page](https://docs.logseq.com/db/start/links/).
 
 # Group notes under a block
@@ -251,6 +258,14 @@ Search for `Recording` and open the tag itself. Check the **Name** column for bo
 ![The Recording tag table has one row named Pier at dawn, with Recording in the Tags column.](https://docs.logseq.com/db/media/recordings.webp)
 
 If you land in a journal, you opened a matching block. Go back to search and choose the tag result. Click a name in its table to inspect the original note.
+
+## Remove a tag from one note
+
+Open the tag picker on **Ferry horn** and remove **Recording** from that block. Check the table again. **Pier at dawn** remains and **Ferry horn** still exists in its journal. Add the tag back before continuing.
+
+## Set up the collection
+
+Open **Recording** and use the menu by the tag title to add a description of what belongs here. Under **Tag properties**, put the fields you fill in most often first. If another tag needs the same fields, [set its parent](https://docs.logseq.com/db/reference/schema/).
 
 To record which microphone you used, [add a property](https://docs.logseq.com/db/organize/properties/).
 
@@ -359,11 +374,13 @@ Create a task that links to **Harbour sounds**. In an empty block, type `(and [[
 
 ## Choose a condition
 
-- `#Task` matches the tag. `(tags book article)` includes either tag. `(priority a)` tests a task priority.
+- `#Task` matches the tag and its child tags. `(tags book article)` includes either tag. `(priority a)` tests a task priority.
 - `"pier"` looks for text. `[[Harbour sounds]]` finds references. `(page "Harbour sounds")` looks for blocks on that page.
 - `(property rating)` checks for a value. `(property rating 4)` checks for a specific value.
 - `(between -7d today)` selects a journal range. `(between created-at -7d now)` checks the creation timestamp.
 - Use `and` for every condition, `or` for any and `not` to exclude a match. Remove the last clause first if the result is empty.
+
+To look three days either side of today, try `(and #Task (between deadline -3d +3d))`. A task with only a scheduled date has no deadline to match.
 
 ## Go beyond the builder
 
@@ -375,9 +392,55 @@ Set one test task to **Doing**. In a new block, choose `/Advanced Query` and ent
 
 The first clause finds blocks with a status. The second keeps the ones with the built-in **Doing** value. Change your test task to **Done** and check that it disappears from the results.
 
+Try [five queries with known results](https://docs.logseq.com/db/organize/recipes/) to compare links, text matches, ratings and dates.
+
 Find saved queries on the **Query** tag page. Their results support [view filters and sorting](https://docs.logseq.com/db/practice/views/).
 
 [Filter a table of books · 0:16 · MP4](https://docs.logseq.com/db/media/04-live-query.mp4)
+
+# Check five queries against a reading log
+
+> Run each example on the same set of books and compare the results with the original notes.
+
+Source: https://docs.logseq.com/db/organize/recipes/ · Markdown: https://docs.logseq.com/db/organize/recipes/index.md
+
+[Download and import the reading log](https://docs.logseq.com/db/examples/personal/). Leave the sample entries unchanged for the first run. The counts below describe that fresh copy.
+
+Open a terminal and run `logseq graph list` to check your graph name. If you named it `sample-personal`, run the first example with this command. For the remaining examples, replace only the expression inside the single quotes.
+
+`logseq query -g sample-personal --query '[:find ?title :where [?p :block/name "exhalation"] [?b :block/refs ?p] [?b :block/title ?title]]'`
+
+## Follow a reference
+
+The first query finds the page by its lower-case name, then looks for blocks whose **refs** include that page. Expect two results, a note about finishing the book and a list of five-star books. Compare them with **Linked references** on the **Exhalation** page.
+
+## Find words without following a link
+
+`[:find ?title :where [?b :block/title ?title] [(clojure.string/includes? ?title "Exhalation")]]`
+
+Expect three distinct titles. This time the page title itself matches. A text match can also find a plain mention that has no link. Try a different capitalisation to see how the comparison works.
+
+## Read a numeric property
+
+`[:find ?title ?stars :where [?t :block/title "Book"] [?b :block/tags ?t] [?b :block/title ?title] [?field :block/title "rating"] [?field :db/ident ?attr] [?b ?attr ?v] [?v :logseq.property/value ?stars] [(>= ?stars 4)]]`
+
+Expect **Exhalation**, **The Dispossessed** and **The Left Hand of Darkness** at five stars and **Project Hail Mary** at four. Change the threshold to five and the four-star book drops out.
+
+Why the extra clauses? The property’s internal name can differ between graphs. The query looks up the name using **rating**. The stored reference points to a value node. The internal ID in `?v` identifies the node. Its star count, `?stars`, is the number to compare.
+
+## Find journals in a date range
+
+`[:find ?day :where [?p :block/journal-day ?day] [(>= ?day 20260901)] [(<= ?day 20260930)]]`
+
+The result includes **20260925**. Journal dates use eight digits in year, month, day order. The two comparisons include both endpoints.
+
+## Check when a page was created
+
+`[:find ?name :where [?p :block/name ?name] [?p :block/created-at ?ms] [(>= ?ms 1790294400000)]]`
+
+Look for **exhalation** in the output. Creation times count milliseconds since the Unix epoch. The cutoff here is midnight UTC on 25 September 2026. A journal’s date and the time someone created that journal can differ.
+
+For a live list inside the app, start with the [query builder](https://docs.logseq.com/db/organize/queries/). For [advanced queries](https://docs.logseq.com/db/organize/syntax/) that should render as blocks, return the matching entities with `(pull ?b [*])`.
 
 # Give a task a deadline
 
@@ -440,6 +503,8 @@ Source: https://docs.logseq.com/db/practice/cards/ · Markdown: https://docs.log
 1. Write `Which microphone records underwater?` as a block.
 2. Press **Enter**, type `A hydrophone.` and press **Tab**. The answer needs to be a [child block](https://docs.logseq.com/db/start/outline/).
 3. Put the cursor back at the end of the question. Type a space and `#Card`. Select **Card**, then press **Esc**.
+
+To convert an existing set of questions, select the question blocks, right-click and choose **Make a Flashcard**. Open the **Card** tag and sort by **Due** to see when each one comes up. If the answers are on the same line as the questions, move each answer under its question first.
 
 ## Test your recall
 
@@ -735,7 +800,7 @@ Source: https://docs.logseq.com/db/reference/library/ · Markdown: https://docs.
 
 1. In the journal, link `[[Harbour/Transport]]` and `[[Harbour/Equipment]]`. The slash places both names under **Harbour**.
 2. Open **Library** from search. Expand **Harbour** and follow **Equipment**.
-3. To include a page that already exists, use **Add existing pages to Library** and choose the existing page rather than typing a second copy of its title.
+3. To include a page that already exists, use **Add existing pages to Library** and select its title.
 
 If a page seems missing, search for the page itself. Its position in the Library and its contents are separate. Check the selected entry before removing it from the hierarchy.
 
@@ -757,11 +822,21 @@ Open the **Recording** tag page and choose **Add tag property**. Select the exis
 
 Use **DateTime** for an exact start time, **Date** for a day, **URL** for a source, **Asset** for a file and **Checkbox** for a yes-or-no answer. Choose **Multiple values** where available if a recording uses several microphones.
 
+## Link the recording to a place
+
+Create a page for **North Pier** and tag it **Place**. Click the **Location** property name to configure it. Under **Specify node tags**, select **Place**. Choose **North Pier** as the location of **Pier at dawn**.
+
+For a list of recordings on the place page, turn on **Enable bidirectional properties** for the **Recording** tag. Reopen **North Pier** and check the reverse links. A plain text location has no target page.
+
 ## Keep spelling consistent
 
 For a short list such as **Indoor**, **Street** and **Water**, create a Text property called **Setting**. Open its configuration and add those values as choices. If values already exist, review the proposed choices for near-duplicates. Set a default only when it’s correct for most new recordings.
 
 You can reorder choices, give them descriptions and limit which choices a particular tag offers. Check **UI position**, **Hide by default** and **Hide empty value** if a field exists in the table but seems to be missing on the block.
+
+## Tick a choice
+
+For a two-state choice property such as **Checked** with values **Pending** and **Verified**, open **Checkbox state mapping**. Assign **Pending** to unchecked and **Verified** to checked. Try the checkbox on one recording and compare the value in the table.
 
 ## Inherit the shared fields
 
@@ -1098,5 +1173,7 @@ Write `Finished [[Exhalation]]` in today’s journal. Follow the link to the exi
 Open **Book** and sort by **rating**. Filter by **genre** to narrow the list. Open **Exhalation** and use its linked references to find the sentence you wrote. The rating belongs to the book and the dated reaction stays in the journal.
 
 [Sort the reading log and check an errand · 0:22 · MP4](https://docs.logseq.com/db/media/ps-personal.mp4)
+
+To check your table from a terminal, [run the five reading log queries](https://docs.logseq.com/db/organize/recipes/) on a fresh copy of the sample.
 
 For a film, use **Movie** and keep the director on the film page. For an errand such as returning a library book, add a [deadline](https://docs.logseq.com/db/practice/deadlines/) to a task in your journal.

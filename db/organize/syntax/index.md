@@ -15,11 +15,13 @@ Create a task that links to **Harbour sounds**. In an empty block, type `(and [[
 
 ## Choose a condition
 
-- `#Task` matches the tag. `(tags book article)` includes either tag. `(priority a)` tests a task priority.
+- `#Task` matches the tag and its child tags. `(tags book article)` includes either tag. `(priority a)` tests a task priority.
 - `"pier"` looks for text. `[[Harbour sounds]]` finds references. `(page "Harbour sounds")` looks for blocks on that page.
 - `(property rating)` checks for a value. `(property rating 4)` checks for a specific value.
 - `(between -7d today)` selects a journal range. `(between created-at -7d now)` checks the creation timestamp.
 - Use `and` for every condition, `or` for any and `not` to exclude a match. Remove the last clause first if the result is empty.
+
+To look three days either side of today, try `(and #Task (between deadline -3d +3d))`. A task with only a scheduled date has no deadline to match.
 
 ## Go beyond the builder
 
@@ -30,6 +32,8 @@ Set one test task to **Doing**. In a new block, choose `/Advanced Query` and ent
 `[:find (pull ?b [*]) :where [?b :logseq.property/status ?s] [?s :db/ident :logseq.property/status.doing]]`
 
 The first clause finds blocks with a status. The second keeps the ones with the built-in **Doing** value. Change your test task to **Done** and check that it disappears from the results.
+
+Try [five queries with known results](https://docs.logseq.com/db/organize/recipes/) to compare links, text matches, ratings and dates.
 
 Find saved queries on the **Query** tag page. Their results support [view filters and sorting](https://docs.logseq.com/db/practice/views/).
 
