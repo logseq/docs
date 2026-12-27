@@ -7,7 +7,9 @@ const { site, base, groups, popular } = guide;
 const prefix = base + "/";
 const page = key => load(readFileSync("dist/" + key + "index.html"));
 const home = page("");
-const navigation = home("#desktop-sidebar a[href]").toArray().map(a => home(a).attr("href"));
+const sidebar = new Map(home("#desktop-sidebar a[href]").toArray().map(a =>
+  [home(a).attr("href"), home(a).text().trim()]));
+const navigation = [...sidebar.keys()];
 const keys = new Set();
 const references = new Set(popular);
 
@@ -19,6 +21,17 @@ function topic(key) {
   const description = $('meta[name="description"]').attr("content");
   assert(title && description && article.length === 1, key);
   keys.add(key);
+  const aliases = [...new Set([sidebar.get(prefix + key + "/"), ...(guide.aliases[key] ?? [])])];
+  assert(aliases.every(tag => typeof tag === "string" && tag.trim()), key);
+  if (key.startsWith("examples/")) {
+    const launch = article.find(".practice");
+    assert.equal(launch.length, 1, key);
+    assert.equal(launch.find("a").attr("href"), "logseq://handbook/" + key);
+    // The native reader offers the import directly, without a link back to itself.
+    launch.remove();
+  }
+  const anchors = article.find("h2, h3").toArray().map(h => $(h).attr("id"));
+  assert(anchors.every(Boolean) && new Set(anchors).size === anchors.length, key);
   article.find("video, img").each((_, media) => {
     const element = $(media);
     const src = element.attr("src");
@@ -44,7 +57,7 @@ function topic(key) {
   article.find("*").each((_, n) => {
     assert(["p","ol","ul","li","h2","h3","strong","em","code","a","img","br"].includes(n.name), key + " " + n.name);
   });
-  return { key, title, description, content: article.html().trim() };
+  return { key, title, aliases, description, content: article.html().trim() };
 }
 
 const children = groups.map(({ directory, label, ...metadata }) => {
@@ -55,6 +68,7 @@ const children = groups.map(({ directory, label, ...metadata }) => {
   return { key: directory, title: label, ...metadata,
     children: paths.sort((a,b) => order(a) - order(b)).map(topic) };
 });
+for (const key of Object.keys(guide.aliases)) assert(keys.has(key), "Unknown alias target " + key);
 for (const key of references) assert(keys.has(key), "Unknown topic " + key);
 
 function edn(value) {

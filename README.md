@@ -12,6 +12,10 @@ Run `npm test` before publishing. To test the built search index, run `npm run p
 
 Edit one MDX file in `src/content/docs/<group>/`. The directory and filename form the stable Handbook key. Preserve them when updating titles. Set the sidebar order, link the topic from the home page, and register any new group in `src/guide.json`.
 
+Add alternative names and shortcuts to `aliases` in `src/guide.json`. Use `mod+shift+p` for a shortcut shared by macOS and Windows. The sidebar label is already searchable. Use descriptive section headings so readers can jump to a step in the Handbook.
+
+Each example starts with `<PracticeGraph />` and includes a manual download. Keep the topic key and pinned sample in sync with the desktop importer. The app verifies the file before importing it into a new graph.
+
 The build reads each rendered article into `dist/handbooks.edn`. Links to other topics stay inside the Handbook. Screenshots use absolute URLs. Video links open the original MP4 so the same steps work on clients without embedded playback. Keep every instruction in the article itself.
 
 - Start with a specific task. Name the menu item, show what changes, and explain how to check or correct the result.

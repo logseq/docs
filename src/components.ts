@@ -14,7 +14,9 @@ import { Tabs, TabItem } from "./components/ui/tabs";
 
 import Demo from "./components/Demo.astro";
 import FirstLesson from "./components/FirstLesson.astro";
+import PracticeGraph from "./components/PracticeGraph.astro";
 export const components = {
+  PracticeGraph,
   FirstLesson,
   Demo,
   Aside,

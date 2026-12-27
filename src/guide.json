@@ -55,5 +55,156 @@
       "color": "#A04B35",
       "description": "Explore five graphs with sample notes and files."
     }
-  ]
+  ],
+  "aliases": {
+    "start/graph": [
+      "new graph",
+      "create graph"
+    ],
+    "start/links": [
+      "journal",
+      "page links",
+      "backlinks",
+      "linked references",
+      "[["
+    ],
+    "start/tasks": [
+      "#Task",
+      "todo",
+      "tasks",
+      "mod+enter"
+    ],
+    "start/outline": [
+      "outliner",
+      "indent",
+      "tab",
+      "shift+tab",
+      "zoom"
+    ],
+    "start/dates": [
+      "calendar",
+      "journal date"
+    ],
+    "start/search": [
+      "find",
+      "search",
+      "mod+k"
+    ],
+    "organize/tags": [
+      "tag",
+      "tags",
+      "#",
+      "hashtag"
+    ],
+    "organize/properties": [
+      "property",
+      "properties",
+      "fields",
+      "mod+p"
+    ],
+    "organize/queries": [
+      "query builder",
+      "query",
+      "/query"
+    ],
+    "organize/recipes": [
+      "datalog",
+      "DataScript",
+      "rating"
+    ],
+    "organize/assets": [
+      "assets",
+      "attachments",
+      "upload"
+    ],
+    "organize/pdf": [
+      "highlight",
+      "PDF"
+    ],
+    "practice/cards": [
+      "#Card",
+      "flashcard",
+      "spaced repetition",
+      "FSRS"
+    ],
+    "practice/templates": [
+      "template",
+      "/template"
+    ],
+    "practice/deadlines": [
+      "due date",
+      "scheduled",
+      "deadline"
+    ],
+    "practice/views": [
+      "table",
+      "gallery",
+      "bulk edit"
+    ],
+    "manage/sync": [
+      "sync",
+      "RTC",
+      "encryption"
+    ],
+    "manage/collaborate": [
+      "collaboration",
+      "invite",
+      "members"
+    ],
+    "manage/backup": [
+      "backup",
+      "zip"
+    ],
+    "manage/import": [
+      "restore",
+      "import",
+      "SQLite"
+    ],
+    "reference/commands": [
+      "slash commands",
+      "/"
+    ],
+    "reference/shortcuts": [
+      "hotkeys",
+      "shortcuts",
+      "keybindings",
+      "mod+shift+p",
+      "mod+z",
+      "mod+shift+z",
+      "esc"
+    ],
+    "reference/nodes": [
+      "block reference",
+      "embed"
+    ],
+    "reference/schema": [
+      "extends",
+      "inheritance"
+    ],
+    "tools/http": [
+      "HTTP API",
+      "REST"
+    ],
+    "tools/cli": [
+      "CLI",
+      "terminal"
+    ],
+    "examples/personal": [
+      "reading list",
+      "book log",
+      "personal"
+    ],
+    "examples/engineer": [
+      "engineer"
+    ],
+    "examples/researcher": [
+      "researcher"
+    ],
+    "examples/writer": [
+      "writer"
+    ],
+    "examples/student": [
+      "student"
+    ]
+  }
 }

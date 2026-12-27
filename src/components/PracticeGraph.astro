@@ -1,0 +1,31 @@
+---
+import { base } from "../guide.json";
+const topic = Astro.url.pathname.slice(base.length + 1).replace(/\/$/, "");
+if (!/^examples\/[a-z]+$/.test(topic)) throw new Error("Practice graphs require an example topic");
+---
+<div class="practice">
+  <a class="launch" href={"logseq://handbook/" + topic}>Open in logseq <span aria-hidden="true">↗</span></a>
+  <span>Choose <strong>Practise in a new graph</strong> in the desktop Handbook. Your notes stay separate.</span>
+</div>
+<style>
+  .practice {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .75rem 1rem;
+    padding: 1rem;
+    margin: 1.25rem 0;
+    border-radius: .8rem;
+    background: color-mix(in srgb, var(--tide) 7%, transparent);
+  }
+  .practice > a {
+    border-radius: .5rem;
+    padding: .6rem .9rem;
+    background: #006761;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .practice > a:hover { background: #004e49; }
+  .practice > span { flex: 1 1 16rem; font-size: .9rem; line-height: 1.55; }
+</style>
