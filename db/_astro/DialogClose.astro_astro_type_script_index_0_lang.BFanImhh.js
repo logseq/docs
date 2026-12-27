@@ -1,0 +1,1 @@
+import{t}from"./url-param-DWSmsBcY.CxtgQJOe.js";t(`[data-dialog-close]`,t=>{let e=()=>t.closest(`dialog`)?.close();return t.addEventListener(`click`,e),()=>t.removeEventListener(`click`,e)});

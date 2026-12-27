@@ -1,0 +1,1 @@
+import{t}from"./url-param-DWSmsBcY.CxtgQJOe.js";t(`[data-nb-switch]`,t=>{let e=()=>{t.setAttribute(`aria-checked`,String(t.getAttribute(`aria-checked`)!==`true`)),t.dispatchEvent(new Event(`change`,{bubbles:!0}))};return t.addEventListener(`click`,e),()=>t.removeEventListener(`click`,e)});

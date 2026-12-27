@@ -1,0 +1,7 @@
+# Practice
+
+## Pages
+
+- [Give a task a deadline](https://docs.logseq.com/db/practice/deadlines/index.md) — Distinguish a return date from the day you plan to do the work.
+- [Reuse a sound check](https://docs.logseq.com/db/practice/templates/index.md) — Insert the same preparation steps before each recording session.
+- [Review a note as a flashcard](https://docs.logseq.com/db/practice/cards/index.md) — Turn a question and its indented answer into a card you can test yourself on.

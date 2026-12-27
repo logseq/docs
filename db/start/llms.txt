@@ -1,0 +1,10 @@
+# Start
+
+## Pages
+
+- [Create a local DB graph](https://docs.logseq.com/db/start/graph/index.md) — Give a project its own journal, pages and attachments.
+- [Link a journal entry to a page](https://docs.logseq.com/db/start/links/index.md) — Keep field notes in date order. See every mention of the project on one page.
+- [Turn a note into a task](https://docs.logseq.com/db/start/tasks/index.md) — Give a journal block a status and mark it done without moving it to a separate list.
+- [Group notes under a block](https://docs.logseq.com/db/start/outline/index.md) — Fold a long answer or a packing list under one line.
+- [Link to tomorrow’s journal](https://docs.logseq.com/db/start/dates/index.md) — Give tomorrow’s plan a date without copying the note into a second journal.
+- [Find a note when you forget the date](https://docs.logseq.com/db/start/search/index.md) — Search the words you remember and check the page above the result.

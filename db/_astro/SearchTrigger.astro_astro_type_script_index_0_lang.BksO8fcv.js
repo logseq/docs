@@ -1,0 +1,1 @@
+import{t}from"./url-param-DWSmsBcY.CxtgQJOe.js";import{h as e}from"./client.D774MbJa.js";t(`[data-search-trigger]`,t=>(e(t),()=>{}));

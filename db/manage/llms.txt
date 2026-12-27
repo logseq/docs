@@ -1,0 +1,9 @@
+# Manage
+
+## Pages
+
+- [Back up a graph with its files](https://docs.logseq.com/db/manage/backup/index.md) — Keep a copy you can open on another computer, including photos and recordings.
+- [Import notes or restore a backup](https://docs.logseq.com/db/manage/import/index.md) — Match the import option to the files you have, then check the new graph.
+- [Send someone one page](https://docs.logseq.com/db/manage/share/index.md) — Share the session notes without sending your whole graph.
+- [Sync an existing local graph](https://docs.logseq.com/db/manage/sync/index.md) — Identify the copy you want to upload before you connect another device.
+- [Open a synced graph on another computer](https://docs.logseq.com/db/manage/devices/index.md) — Check that both devices show the same note before you continue editing.

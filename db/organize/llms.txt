@@ -1,0 +1,8 @@
+# Organize
+
+## Pages
+
+- [Collect recordings from different days](https://docs.logseq.com/db/organize/tags/index.md) — Use one tag to give every recording a row in the same table.
+- [Record a microphone as a property](https://docs.logseq.com/db/organize/properties/index.md) — Give the equipment name its own field so you can reuse it on the next recording.
+- [Show tasks on a project page](https://docs.logseq.com/db/organize/queries/index.md) — Put a live list beside your project notes and check it against a task you already know.
+- [Attach a recording to a note](https://docs.logseq.com/db/organize/assets/index.md) — Keep the audio file beside the observations you made at the pier.

@@ -1,0 +1,1 @@
+import{t as e}from"./url-param-DWSmsBcY.CxtgQJOe.js";e(`[data-steps]`,function(e){return e.querySelectorAll(`:scope > ol`).forEach(e=>e.setAttribute(`role`,`list`)),()=>{}});

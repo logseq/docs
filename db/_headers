@@ -1,0 +1,33 @@
+# Nimbus agent discovery (generated)
+/db
+  Link: <https://docs.logseq.com/db/llms.txt>; rel="describedby"; type="text/plain"
+  Link: <https://docs.logseq.com/db/index.md>; rel="alternate"; type="text/markdown"
+
+/db/
+  Link: <https://docs.logseq.com/db/llms.txt>; rel="describedby"; type="text/plain"
+  Link: <https://docs.logseq.com/db/index.md>; rel="alternate"; type="text/markdown"
+
+/db/index.md
+  Content-Type: text/markdown; charset=utf-8
+
+/db/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+/db/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+
+/db/robots.txt
+  Content-Type: text/plain; charset=utf-8
+
+/db/*/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+/db/*/index.md
+  Content-Type: text/markdown; charset=utf-8
+
+/db/index.mdx
+  Content-Type: text/mdx; charset=utf-8
+
+/db/*/index.mdx
+  Content-Type: text/mdx; charset=utf-8
+# End Nimbus agent discovery
