@@ -1,0 +1,9 @@
+# Examples
+
+## Pages
+
+- [Turn a lecture into a review question](https://docs.logseq.com/db/examples/student/index.md) — Find the lecture again from a concept page and practise one question from it.
+- [Check a claim against a paper](https://docs.logseq.com/db/examples/researcher/index.md) — Turn a marked passage into a note you can verify later.
+- [Check a character’s point of view](https://docs.logseq.com/db/examples/writer/index.md) — Compare a scene’s narrator with its outline before you move it to another chapter.
+- [Follow a ticket through a sprint](https://docs.logseq.com/db/examples/engineer/index.md) — Connect a stand-up note, reproduction steps and a follow-up task.
+- [Keep a reading log from your journal](https://docs.logseq.com/db/examples/personal/index.md) — Record a finished book once and find it by author or rating.

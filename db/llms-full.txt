@@ -1,20 +1,26 @@
-# Logseq DB
+# logseq
 
-> A field guide to Logseq DB graphs, from a first journal entry to a working project.
+> A field guide to logseq graphs, from a first journal entry to a working project.
 
 Index: https://docs.logseq.com/db/llms.txt
 
-# Logseq DB field guide
+# Learn logseq
 
-> A notebook for a harbour recording project, from the first journal entry to the backup you take home.
+> Write a note in today’s journal and see it appear on a project page. Then try the same idea with your own notes.
 
 Source: https://docs.logseq.com/db/ · Markdown: https://docs.logseq.com/db/index.md
 
-## Where do I start?
+Already have notes? [Import a folder or backup](https://docs.logseq.com/db/manage/import/) or [check what changes in a DB graph](https://docs.logseq.com/db/reference/changes/).
 
-- [Write your first journal entry](https://docs.logseq.com/db/start/links/) Follow a link from a note to the page that collects your fieldwork.
-- [Bring over existing notes](https://docs.logseq.com/db/manage/import/) Open a Markdown folder, a Logseq backup or an export from another app.
-- [Create a local graph](https://docs.logseq.com/db/start/graph/) Try the examples in a space of your own.
+## Explore an example graph
+
+Each guide includes a short video and a graph you can download. Try the steps in a fresh copy.
+
+- [Course notes · Turn a lecture into flashcards](https://docs.logseq.com/db/examples/student/)
+- [Research · Link a claim to a PDF](https://docs.logseq.com/db/examples/researcher/)
+- [Fiction · Follow a character into a scene](https://docs.logseq.com/db/examples/writer/)
+- [Engineering · Trace a ticket through a sprint](https://docs.logseq.com/db/examples/engineer/)
+- [Reading · Sort a book log by rating](https://docs.logseq.com/db/examples/personal/)
 
 ## Write and find notes
 
@@ -28,13 +34,16 @@ Source: https://docs.logseq.com/db/ · Markdown: https://docs.logseq.com/db/inde
 - [Record equipment in a property](https://docs.logseq.com/db/organize/properties/)
 - [Show tasks with a live query](https://docs.logseq.com/db/organize/queries/)
 - [Attach an audio file](https://docs.logseq.com/db/organize/assets/)
+- [Keep a quote linked to its PDF](https://docs.logseq.com/db/organize/pdf/)
+- [Write and check a query](https://docs.logseq.com/db/organize/syntax/)
 
 ## Plan and review
 
-- [Turn a note into a task](https://docs.logseq.com/db/start/tasks/)
 - [Give a task a deadline](https://docs.logseq.com/db/practice/deadlines/)
 - [Reuse a sound check as a template](https://docs.logseq.com/db/practice/templates/)
 - [Review a question as a flashcard](https://docs.logseq.com/db/practice/cards/)
+- [Sort, group and update a table](https://docs.logseq.com/db/practice/views/)
+- [Repeat a weekly equipment check](https://docs.logseq.com/db/practice/repeat/)
 
 ## Move and protect your work
 
@@ -42,8 +51,29 @@ Source: https://docs.logseq.com/db/ · Markdown: https://docs.logseq.com/db/inde
 - [Export one page](https://docs.logseq.com/db/manage/share/)
 - [Set up Sync](https://docs.logseq.com/db/manage/sync/)
 - [Open the graph on another computer](https://docs.logseq.com/db/manage/devices/)
+- [Invite someone to a shared graph](https://docs.logseq.com/db/manage/collaborate/)
 
-These instructions use Logseq Native on macOS. If your graph stores each page in its own Markdown file, see the [file graph documentation](https://docs.logseq.com/).
+## Reference
+
+- [Move a file graph into a DB graph](https://docs.logseq.com/db/reference/migration/)
+- [Refer to a block or embed a branch](https://docs.logseq.com/db/reference/nodes/)
+- [Group pages in the Library](https://docs.logseq.com/db/reference/library/)
+- [Give every recording the same fields](https://docs.logseq.com/db/reference/schema/)
+- [Choose a command while writing](https://docs.logseq.com/db/reference/commands/)
+- [Find and change a shortcut](https://docs.logseq.com/db/reference/shortcuts/)
+- [Find missing work and collect a useful bug report](https://docs.logseq.com/db/reference/faq/)
+
+## Apps and automation
+
+- [Check a plugin against a DB graph](https://docs.logseq.com/db/tools/plugins/)
+- [Check what a reader can see](https://docs.logseq.com/db/tools/publish/)
+- [Inspect a graph from a terminal](https://docs.logseq.com/db/tools/cli/)
+- [Read the active desktop page over HTTP](https://docs.logseq.com/db/tools/http/)
+- [Connect an MCP client to logseq](https://docs.logseq.com/db/tools/mcp/)
+- [Test a graph transformation on a copy](https://docs.logseq.com/db/tools/scripts/)
+- [Check a self-hosted Sync endpoint](https://docs.logseq.com/db/tools/hosting/)
+
+These instructions use the native macOS app with a DB graph. If your graph stores each page in its own Markdown file, see the [file graph documentation](https://docs.logseq.com/).
 
 # Create a local DB graph
 
@@ -51,7 +81,7 @@ These instructions use Logseq Native on macOS. If your graph stores each page in
 
 Source: https://docs.logseq.com/db/start/graph/ · Markdown: https://docs.logseq.com/db/start/graph/index.md
 
-A graph is the collection of notes Logseq opens together. Links, tags and search work within that graph. If you want to find a field recording alongside your other work, keep both in the same graph.
+A graph is the collection of notes logseq opens together. Links, tags and search work within that graph. If you want to find a field recording alongside your other work, keep both in the same graph.
 
 ## Start with an empty graph
 
@@ -78,7 +108,7 @@ You’re recording sounds at the harbour. Write the plan to meet Jo in today’s
 ## Write it once
 
 1. Open **Journals** in your DB graph. Click an empty line under today’s date. Each line with a bullet is a block.
-2. Type `Meet Jo at the pier for`, add a space, then type `[[`. Logseq supplies the closing brackets.
+2. Type `Meet Jo at the pier for`, add a space, then type `[[`. logseq supplies the closing brackets.
 3. Type `Harbour sounds`. Choose **New page Harbour sounds** or select the existing page if it’s already in the list.
 4. Press **Esc** to leave the editor. Click **Harbour sounds** in the note.
 
@@ -94,7 +124,11 @@ Click the date to return to that journal. Tomorrow, link another block to the sa
 
 If the line is missing, check the journal. Plain text like `Harbour sounds` won’t create a reference. Type `[[` and pick the page from the list.
 
-Next, [make a packing reminder](https://docs.logseq.com/db/start/tasks/).
+## Try a second entry
+
+Watch how a link and a task fit on the same journal page. Then [make a packing reminder](https://docs.logseq.com/db/start/tasks/) for your project.
+
+[Write a journal entry with a page link and a task · 0:19 · MP4](https://docs.logseq.com/db/media/01-journal-writing.mp4)
 
 # Turn a note into a task
 
@@ -148,6 +182,8 @@ If another note folds up too, click that note and press **Shift + Tab** to move 
 
 You can now [review this pair as a flashcard](https://docs.logseq.com/db/practice/cards/).
 
+[Fold a branch and return through the breadcrumb · 0:15 · MP4](https://docs.logseq.com/db/media/07-outliner-ops.mp4)
+
 # Link to tomorrow’s journal
 
 > Give tomorrow’s plan a date without copying the note into a second journal.
@@ -191,6 +227,8 @@ Open **Pages** in the left sidebar. Scan **Page name** and **Updated At**. You c
 ![Pages lists the journal dates under Page name beside the Updated At column.](https://docs.logseq.com/db/media/pages.webp)
 
 If both searches come up empty, check the graph name in the sidebar. [Switch graphs](https://docs.logseq.com/db/start/graph/) before recreating a missing page.
+
+[Find a block by typing part of a title · 0:19 · MP4](https://docs.logseq.com/db/media/05-cmdk-search.mp4)
 
 # Collect recordings from different days
 
@@ -241,6 +279,8 @@ On a second recording, pick **Microphone** from the property list. Put the secon
 
 For measurements such as duration in seconds, choose **Number** when you create the field. Use **Date** for the recording day if you logged it later.
 
+To compare both microphones, [sort the table by property](https://docs.logseq.com/db/practice/views/). To give every new recording the field, [set it up on the tag](https://docs.logseq.com/db/reference/schema/).
+
 # Show tasks on a project page
 
 > Put a live list beside your project notes and check it against a task you already know.
@@ -285,6 +325,60 @@ You can also drag a file onto a block. To fold the recording with its descriptio
 
 A database export can contain the reference to an attachment without its bytes. Before you move computers, [download a full backup](https://docs.logseq.com/db/manage/backup/) and open a recording in the restored copy.
 
+# Keep a quote linked to its PDF
+
+> Read a passage in your notes and return to the source page.
+
+Source: https://docs.logseq.com/db/organize/pdf/ · Markdown: https://docs.logseq.com/db/organize/pdf/index.md
+
+## Mark a passage
+
+1. [Attach a PDF](https://docs.logseq.com/db/organize/assets/) to a block. Click the attachment to open the reader.
+2. Select a short passage and choose a highlight colour. Open the annotation and add a note about why the passage matters.
+3. Copy the annotation’s reference into your project outline. Follow it and check that the reader returns to the passage.
+
+A PDF annotation is a node. That lets you reference one passage from several notes and keep your commentary separate from the quotation.
+
+## Find the document again
+
+Open **Asset** from search to see the graph’s file inventory. Search for the document name or filter by type. An external web link still points to the remote file. Import a local copy if you need it in the graph’s [backup ZIP](https://docs.logseq.com/db/manage/backup/).
+
+[Follow a PDF highlight back to its page · 0:14 · MP4](https://docs.logseq.com/db/media/06-pdf-annotation.mp4)
+
+To practise with a PDF already attached, [open the sample research library](https://docs.logseq.com/db/examples/researcher/).
+
+# Write and check a query
+
+> Test one condition at a time against a block you can find by hand.
+
+Source: https://docs.logseq.com/db/organize/syntax/ · Markdown: https://docs.logseq.com/db/organize/syntax/index.md
+
+## Start with one match
+
+Create a task that links to **Harbour sounds**. In an empty block, type `(and [[Harbour sounds]] (task todo doing))` and use `/Query` to run it. Change that task to **Done**. It should drop out of the result.
+
+## Choose a condition
+
+- `#Task` matches the tag. `(tags book article)` includes either tag. `(priority a)` tests a task priority.
+- `"pier"` looks for text. `[[Harbour sounds]]` finds references. `(page "Harbour sounds")` looks for blocks on that page.
+- `(property rating)` checks for a value. `(property rating 4)` checks for a specific value.
+- `(between -7d today)` selects a journal range. `(between created-at -7d now)` checks the creation timestamp.
+- Use `and` for every condition, `or` for any and `not` to exclude a match. Remove the last clause first if the result is empty.
+
+## Go beyond the builder
+
+Use **Advanced Query** for a DataScript query that joins attributes across nodes. Inspect the schema in your DB graph before adapting a query written for file graphs. Check one clause against the [query builder](https://docs.logseq.com/db/organize/queries/) before adding joins.
+
+Set one test task to **Doing**. In a new block, choose `/Advanced Query` and enter this query.
+
+`[:find (pull ?b [*]) :where [?b :logseq.property/status ?s] [?s :db/ident :logseq.property/status.doing]]`
+
+The first clause finds blocks with a status. The second keeps the ones with the built-in **Doing** value. Change your test task to **Done** and check that it disappears from the results.
+
+Find saved queries on the **Query** tag page. Their results support [view filters and sorting](https://docs.logseq.com/db/practice/views/).
+
+[Filter a table of books · 0:16 · MP4](https://docs.logseq.com/db/media/04-live-query.mp4)
+
 # Give a task a deadline
 
 > Distinguish a return date from the day you plan to do the work.
@@ -310,6 +404,8 @@ Search for the **Task** tag and open it. Find the reminder by name. Its **Status
 ![A row on the Task tag page shows the task name, tag and Todo status.](https://docs.logseq.com/db/media/tasklist.webp)
 
 When you return it, [mark the task done](https://docs.logseq.com/db/start/tasks/).
+
+[Change the status of an errand · 0:18 · MP4](https://docs.logseq.com/db/media/03-task-states.mp4)
 
 # Reuse a sound check
 
@@ -357,6 +453,56 @@ Say the answer, then press **S** or click **Show answers**. Choose **Again** if 
 
 The times shown are for this review. If the queue is empty, open the **Card** tag and check the **Due** column before creating the card again.
 
+[Reveal a card and rate the answer · 0:20 · MP4](https://docs.logseq.com/db/media/08-flashcard-review.mp4)
+
+For a question you can trace back to the original slides, try the [course notes exercise](https://docs.logseq.com/db/examples/student/).
+
+# Sort, group and update a table
+
+> Build a short list of recordings to check without changing the underlying notes.
+
+Source: https://docs.logseq.com/db/practice/views/ · Markdown: https://docs.logseq.com/db/practice/views/index.md
+
+## Keep the original view
+
+Open a [tag table](https://docs.logseq.com/db/organize/tags/). Use **+** next to the view name to create another view. Name it **Equipment check**. Use **Filter** for conditions you want to keep with the view. Use the temporary search to find one take. Clear the search to see every row that matches your filters.
+
+Choose **Table** to compare values, **List** to scan titles or **Gallery** to browse visual assets. Use the view menu to group rows by a property. Check the group with an empty value for recordings you haven’t classified.
+
+## Sort and edit
+
+Use a column header to sort. Drag a column edge to resize it. Pin important columns or hide fields you don’t need. Press **Enter** on an editable cell to change its value and **Esc** to leave it. **New** adds a row.
+
+Select two rows with the same equipment. In the bulk action bar, choose **Set Property**, pick **Microphone** and enter the shared value. Check both rows before selecting more. **Unset Property** clears a value on the selected rows. You can also tag the selection or copy its titles.
+
+## Export just the results
+
+Check the filter and visible count first. In a view that offers **Export EDN**, that action copies the visible results. A [graph backup](https://docs.logseq.com/db/manage/backup/) includes the rest of the graph too.
+
+[Sort a reading list by a property · 0:19 · MP4](https://docs.logseq.com/db/media/02-book-table-sort.mp4)
+
+Try this with the [reading log](https://docs.logseq.com/db/examples/personal/) to sort by rating, or the [research library](https://docs.logseq.com/db/examples/researcher/) to filter by reading status.
+
+# Repeat a weekly equipment check
+
+> Keep one task and move its due date forward each time you finish.
+
+Source: https://docs.logseq.com/db/practice/repeat/ · Markdown: https://docs.logseq.com/db/practice/repeat/index.md
+
+## Set a repeat interval
+
+1. Create a test task called **Charge the recorder**. [Set a deadline](https://docs.logseq.com/db/practice/deadlines/) for the first check.
+2. Open the date again and enable **Repeat task**. Choose a weekly interval.
+3. Inspect the next date and the condition under **When**. Use **Status** and **Done** for a normal task.
+
+![Repeat settings appear next to the calendar, including the next date and the status that triggers it.](https://docs.logseq.com/db/media/deadline.webp)
+
+## Try it once
+
+Mark the test task **Done**. Check that the date advances and the task returns to **Todo**. That explains why the task may still appear in a query for unfinished work.
+
+If your team needs extra fields, create a tag that [extends Task](https://docs.logseq.com/db/reference/schema/). Keep shared task properties on **Task** and add equipment-specific fields on the child tag.
+
 # Back up a graph with its files
 
 > Keep a copy you can open on another computer, including photos and recordings.
@@ -390,11 +536,11 @@ Source: https://docs.logseq.com/db/manage/import/ · Markdown: https://docs.logs
 Open **…** at the upper right and choose **Import**. The **Import existing notes** screen creates a new graph. Your current graph stays in place.
 
 - **Logseq backup** accepts the ZIP from [Download ZIP](https://docs.logseq.com/db/manage/backup/). Leave it zipped.
-- **Notes folder** accepts a folder of Markdown notes or a Logseq file graph. Choose the folder that contains your notes.
+- **Notes folder** accepts a folder of Markdown notes or a logseq file graph. Choose the folder that contains your notes.
 - **SQLite** accepts a database file ending in `.sqlite`, `.sqlite3` or `.db`. It has no attachments inside it.
 - **EDN** accepts a graph export ending in `.edn`.
 
-![Import existing notes separates notes folders and other apps from Logseq backups and database files.](https://docs.logseq.com/db/media/import.webp)
+![Import existing notes separates notes folders and other apps from logseq backups and database files.](https://docs.logseq.com/db/media/import.webp)
 
 For an export from Notion, choose **Notion** even if the file is a ZIP. The source determines which importer can read it.
 
@@ -449,6 +595,16 @@ Start on the computer with your latest notes. [Download a full backup](https://d
 
 Check that the graph is currently open and you are signed in with a Sync-enabled account. If the same name already appears under **Remote graphs**, [open that graph on the other device](https://docs.logseq.com/db/manage/devices/) and compare recent notes before deciding which copy to keep.
 
+## Start with a new graph
+
+After signing in, choose **Create db graph** and select **Use Logseq Sync?**. Check **Settings → Encryption** and store your encryption password somewhere you can reach from your other devices.
+
+A forced password reset makes existing encrypted data on the server unreadable. Make a local backup of every affected graph before a reset. You’ll need a working local copy to upload each graph again.
+
+Keep the live database out of file-sync folders. To move an offline copy, sync a completed [ZIP backup](https://docs.logseq.com/db/manage/backup/) instead.
+
+For real-time collaboration, [invite someone to the shared graph](https://docs.logseq.com/db/manage/collaborate/) using their own account.
+
 # Open a synced graph on another computer
 
 > Check that both devices show the same note before you continue editing.
@@ -474,3 +630,473 @@ If the recent note is missing, pause here. Check the graph name and account on b
 Add a short, recognisable line to the downloaded graph. Wait for it to appear on the first computer. Check an attachment separately, since files can still be downloading when the text arrives.
 
 If the graph never appears under **Remote graphs**, return to the first computer and [check the upload](https://docs.logseq.com/db/manage/sync/).
+
+# Invite someone to a shared graph
+
+> Check who can edit the graph and confirm that both people see the same change.
+
+Source: https://docs.logseq.com/db/manage/collaborate/ · Markdown: https://docs.logseq.com/db/manage/collaborate/index.md
+
+## Decide what to share
+
+An invitation gives someone access to the graph. For a single read-only page, [publish the page](https://docs.logseq.com/db/tools/publish/) or [export a copy](https://docs.logseq.com/db/manage/share/). If you keep your private journal in the same graph, create a separate graph for the shared project first.
+
+## Send an invitation
+
+1. Open the shared graph, check its name and [set up Sync](https://docs.logseq.com/db/manage/sync/). Ask your collaborator to set up Sync encryption in their account.
+2. Open **Settings → Collaboration**. Enter the email address associated with their account. Check the spelling before choosing **Invite**.
+3. Check **Members**. Ask the other person to open the graph and add a line to a test page. Reply in a child block. Check that both edits appear on both devices.
+
+## If an invitation fails
+
+If the app says it could not confirm sharing the encryption key, the member may already be listed. Check the list and ask them to open the graph before sending another invitation. Never send your encryption password.
+
+To end access, find the person under **Members**, choose **Remove access** and check the list again. They may still have copies of material they have already downloaded.
+
+# What changes in a DB graph?
+
+> Decide what to keep in Markdown and what to check when you switch.
+
+Source: https://docs.logseq.com/db/reference/changes/ · Markdown: https://docs.logseq.com/db/reference/changes/index.md
+
+## Where your notes live
+
+A file graph stores a page in a text file. A DB graph stores pages and blocks in a database. Its attachments live alongside that database. You can still write an outline, follow references and use Markdown formatting in the editor.
+
+In a file graph you might open a page file to check the text. In a DB graph, open **Pages** or [search for a line](https://docs.logseq.com/db/start/search/). For a copy you can read in another editor, choose **… → Export graph → Markdown**. The native desktop app also offers **Markdown Mirror** under **Settings → Features** on supported local graphs.
+
+## What to check after an import
+
+- **Names.** A page and a block are both nodes. They can have the same title. Check the icon, tag and parent page in search before opening a result.
+- **References.** The `[[` picker can find both pages and blocks. Check a note that used an old block reference.
+- **Tags.** A tag can supply fields to each item that carries it. [Open its table](https://docs.logseq.com/db/organize/tags/) to check which items came across.
+- **Tasks.** A task has a **Status** property. Check an unfinished task and a finished one, especially if you used a custom workflow.
+- **Queries.** A query that used file graph attributes may need a new filter. Rebuild one example against a known result before converting a collection.
+
+A Markdown export leaves out fields. Keep a [full backup](https://docs.logseq.com/db/manage/backup/) if you need to restore the graph.
+
+# Move a file graph into a DB graph
+
+> Use a small set of known notes to check the conversion before you switch.
+
+Source: https://docs.logseq.com/db/reference/migration/ · Markdown: https://docs.logseq.com/db/reference/migration/index.md
+
+## Pick five checks
+
+In the old graph, find a page with a backlink, an open task, a property with several values, a PDF and a query with a known result. Write down their names and the query count. Keep a copy of the whole folder, including its assets.
+
+## Convert the folder
+
+Choose **… → Import → Notes folder** and select the root of the file graph. Use a fresh graph name. If the importer offers tag options, try them on a copy.
+
+- **All tags** works well when your old tags name types such as **Book**. Choosing **specific tags** lets you keep broad topics as page references.
+- A field such as `type` can supply additional tags. A parent field can supply the relationship between a tag and its parent. Inspect the values before enabling either conversion.
+- Removing inline tags changes the visible wording. Keep them if you used tags in sentences.
+
+![The Notes folder importer appears above the separate options for app exports and backups.](https://docs.logseq.com/db/media/import.webp)
+
+## Compare the result
+
+Look up all five checks in the new graph. Check that an inferred **Number** property holds a quantity, especially if your old notes include IDs with leading zeros. Open the PDF from a block and follow a reference in both directions.
+
+Inspect blocks containing multiple queries, embeds or quotes. A conversion can keep only one structured item in a block. Split the originals into separate blocks in a copy of the folder, then repeat the import into another new graph. Do the same for multiple code snippets if the importer can’t split them for you.
+
+# Refer to a block or embed a branch
+
+> Choose whether a second page needs the name, a single line or the entire outline.
+
+Source: https://docs.logseq.com/db/reference/nodes/ · Markdown: https://docs.logseq.com/db/reference/nodes/index.md
+
+## Link the exact line
+
+In a project summary, type `[[` and search for the line **Pack the spare recorder**. Choose the block under its journal date. You can also open the block bullet’s menu, copy its reference and paste it into the summary.
+
+The reference points to that particular block. Edit the original to say **Pack the spare recorder and batteries**. Check the summary to see the revised wording.
+
+## See where a block is used
+
+Click the original block’s bullet to zoom in. Expand **Linked references** to find the summary. Check **Unlinked references** for matching words that have no link. Use the breadcrumb to return to the outline.
+
+## Show its children too
+
+Type `/Node embed` in a new block and choose the same item. Expand it to see its children. A [template](https://docs.logseq.com/db/practice/templates/) makes an independent copy if you want this week’s packing list to change separately.
+
+## When a block grows into a page
+
+A page has a name you can find in **Pages**. A block has a position in an outline and can repeat the wording of another block. On a top-level block, the built-in **Page** tag can promote the block into the [page hierarchy](https://docs.logseq.com/db/reference/library/). Check the result in **Library**. To reverse the promotion, open the tag picker on that node and remove **Page**.
+
+# Group pages in the Library
+
+> Give project pages a shared path while keeping their contents separate.
+
+Source: https://docs.logseq.com/db/reference/library/ · Markdown: https://docs.logseq.com/db/reference/library/index.md
+
+## Create a namespace
+
+1. In the journal, link `[[Harbour/Transport]]` and `[[Harbour/Equipment]]`. The slash places both names under **Harbour**.
+2. Open **Library** from search. Expand **Harbour** and follow **Equipment**.
+3. To include a page that already exists, use **Add existing pages to Library** and choose the existing page rather than typing a second copy of its title.
+
+If a page seems missing, search for the page itself. Its position in the Library and its contents are separate. Check the selected entry before removing it from the hierarchy.
+
+## Decide between a path and a tag
+
+The **Harbour** path answers “Where do these pages belong?” To sort every recording by microphone, including ones from other projects, give each recording the [same tag and properties](https://docs.logseq.com/db/reference/schema/).
+
+# Give every recording the same fields
+
+> Share a field across a tag and specialise it for a smaller group.
+
+Source: https://docs.logseq.com/db/reference/schema/ · Markdown: https://docs.logseq.com/db/reference/schema/index.md
+
+## Add fields to a tag
+
+Open the **Recording** tag page and choose **Add tag property**. Select the existing **Microphone** property. Add a second property, **Location**, with type **Node** if you want to link each location to its page. Open a tagged block and check the fields there.
+
+![The microphone property type picker offers Text, Number, Date, DateTime, Checkbox, URL, Node and Asset.](https://docs.logseq.com/db/media/field.webp)
+
+Use **DateTime** for an exact start time, **Date** for a day, **URL** for a source, **Asset** for a file and **Checkbox** for a yes-or-no answer. Choose **Multiple values** where available if a recording uses several microphones.
+
+## Keep spelling consistent
+
+For a short list such as **Indoor**, **Street** and **Water**, create a Text property called **Setting**. Open its configuration and add those values as choices. If values already exist, review the proposed choices for near-duplicates. Set a default only when it’s correct for most new recordings.
+
+You can reorder choices, give them descriptions and limit which choices a particular tag offers. Check **UI position**, **Hide by default** and **Hide empty value** if a field exists in the table but seems to be missing on the block.
+
+## Inherit the shared fields
+
+Create a tag called **Underwater**. On its tag page, set **Extends** to **Recording**. Add a Number property called **Depth in metres** to **Underwater**. Tag a test block **Underwater** and check for both the shared fields and depth.
+
+Use **Apply template to tags** on a [template block](https://docs.logseq.com/db/practice/templates/) to give new recordings a standard set of child blocks as well.
+
+# Choose a command while writing
+
+> Find a slash command by what you want the block to do.
+
+Source: https://docs.logseq.com/db/reference/commands/ · Markdown: https://docs.logseq.com/db/reference/commands/index.md
+
+## In a block
+
+Type `/` in an empty block. Start typing the name of the command, check the highlighted result and press **Enter**. Press **Esc** to dismiss the menu.
+
+- **Node reference** points to a page or block. **Node embed** displays its contents. **Link** takes a web address. **Image link** displays a remote image.
+- **Heading** changes a heading level. **Number list** numbers a list item. **Number children** applies numbering below a parent.
+- **Quote**, **Code block** and **Math block** give the block a specialised editor. Use backticks for a short piece of code inside a sentence.
+- **Today**, **Tomorrow** and **Yesterday** insert a journal link. **Date picker** lets you choose another day. **Current time** inserts the time.
+- **Todo**, **Doing** and **Done** set a task’s status. Search for **Priority**, **Scheduled** or **Deadline** to plan the work.
+- **Cloze** hides part of a flashcard. **Template** inserts saved blocks. **Upload an asset** opens the file picker.
+- **Query** opens the builder. **Advanced Query** accepts a DataScript query. Check available query functions in the command list for your build.
+
+## Outside the editor
+
+Right-click a bullet for actions on that block, including copying its reference, moving it and adding a reaction. For actions on the app itself, use [command search](https://docs.logseq.com/db/reference/shortcuts/).
+
+![Typing Upload after the slash narrows the command list to Upload an asset.](https://docs.logseq.com/db/media/upload.webp)
+
+The menu depends on the host and enabled features. Search for calculator, HTML or video embeds by name if you used them on the web. A plugin can also supply its own commands.
+
+# Find and change a shortcut
+
+> Check which command a key runs in your current setup.
+
+Source: https://docs.logseq.com/db/reference/shortcuts/ · Markdown: https://docs.logseq.com/db/reference/shortcuts/index.md
+
+Open **Settings → Shortcuts** and filter by command name. Use the keyboard control to look up a key combination. Select the command to record a different shortcut and check any conflict before saving.
+
+## Common Mac defaults
+
+- **⌘ K** opens node search. **⌘ ⇧ P** opens command search. Try **Quick add** or **Move blocks to**.
+- **⌘ Enter** cycles the task status. **⌘ P** opens the property picker on a block.
+- **Tab** indents. **Shift + Tab** moves a block up one level. **⌘ Z** undoes a change and **⌘ ⇧ Z** redoes it.
+- **Esc** leaves the current editor or closes the open picker.
+
+## Two-key commands
+
+Leave text editing with **Esc** and select a block. Press the letters one after the other. For example, `p` then `s` opens Status on a task. Try `p p` for Priority, `p d` for Deadline, `p t` for tags or `p a` to show properties.
+
+If letters appear in a note, the editor still has focus. If a shortcut does nothing, look up its command in **Shortcuts**. The settings list reflects your platform and custom bindings.
+
+![The search panel separates matching nodes from the option to create a page.](https://docs.logseq.com/db/media/search.webp)
+
+# Find missing work and collect a useful bug report
+
+> Check the graph, the view and the original block before you try a restore.
+
+Source: https://docs.logseq.com/db/reference/faq/ · Markdown: https://docs.logseq.com/db/reference/faq/index.md
+
+## A page disappeared
+
+Check **All graphs** for the open graph, then search for a phrase inside the missing page. Clear any search or filter on the current table. Expand folded parents. If you deleted the note, open **… → Recycle** and check the entries there.
+
+Before attempting a restore, [save the current graph](https://docs.logseq.com/db/manage/backup/). Import the older backup separately so you can compare both copies.
+
+## A command or integration is missing
+
+Check **Settings → Features**, then search the command list. Mobile, web and native builds can expose different tools. Check your exact build before moving a workflow that relies on a calendar view, whiteboards or a Zotero plugin. Test one document and one annotation in a disposable graph.
+
+## Can I use this graph on mobile?
+
+Check that the mobile build supports DB graphs before signing in. See the [release downloads](https://github.com/logseq/logseq/releases) for the platforms available for your version. Test with a small graph and an attachment before relying on it away from your desk.
+
+## Which features need an account?
+
+You can create a local graph, write notes, run queries and export your work offline. For hosted Sync, [collaboration](https://docs.logseq.com/db/manage/collaborate/) and [publishing](https://docs.logseq.com/db/tools/publish/), check the services enabled for your account. If you run your own service, check the [server settings](https://docs.logseq.com/db/tools/hosting/) before signing in.
+
+## A synced graph looks different
+
+Check the account, graph name and [second device](https://docs.logseq.com/db/manage/devices/). Plan limits and access to Sync are shown by the account you signed in with. If an encrypted graph asks for a password, use the graph encryption password. Keep the working copy available while you troubleshoot.
+
+## Report a reproducible problem
+
+Copy the version and revision from Help. Include the operating system, graph type, exact steps, expected result and actual result. Try the same steps in a new graph with invented notes. Share a small example and crop private details from screenshots. A database backup or debug export can contain your notes.
+
+# Check a plugin against a DB graph
+
+> Try a small example before depending on an extension in your main graph.
+
+Source: https://docs.logseq.com/db/tools/plugins/ · Markdown: https://docs.logseq.com/db/tools/plugins/index.md
+
+## Install and test
+
+1. In **Settings → Features**, check that plugins are enabled. Open command search, choose **Go to plugins dashboard**, then **Marketplace**. Search the [marketplace](https://logseq.github.io/marketplace/) for an extension that supports your host and DB graphs.
+2. Read what it can access. Start with a [test graph](https://docs.logseq.com/db/start/graph/) containing a page, a child block and a tag.
+3. Install the plugin. Run its command on the test page. Close and reopen the page to check the saved result. For a theme, check both light and dark backgrounds and the selected row in a table.
+
+## If a plugin expects Markdown files
+
+A DB graph stores blocks in the database. A plugin that edits a page by rewriting a Markdown file may need a DB-specific update. Disable it and retry the same operation with built-in commands.
+
+For a new extension, start with the [JavaScript plugin SDK](https://logseq.github.io/plugins/). For an external tool that reads the current page, try the [desktop HTTP API](https://docs.logseq.com/db/tools/http/) first.
+
+# Check what a reader can see
+
+> Share a page online and inspect the result outside your signed-in session.
+
+Source: https://docs.logseq.com/db/tools/publish/ · Markdown: https://docs.logseq.com/db/tools/publish/index.md
+
+## Publish one page
+
+1. Sign in. Try a page containing only sample text. Check the child blocks, embeds, attachments and links you plan to include.
+2. Open **… → Publish page**. Check the destination. **Leaving the password blank makes the page public.** To restrict access, set a password before publishing. Password-protected pages are excluded from shared search. If the page should stay private, cancel here and [send an exported copy](https://docs.logseq.com/db/manage/share/) instead.
+3. Open the resulting link in a signed-out browser. Expand a folded section, follow a link and check the search results. Check that readers can open any files you meant to share.
+
+To update the published copy, publish the page again. To take it down, return to the publish dialog, choose **Unpublish** and check the old URL in a signed-out window.
+
+## Choose the publishing method
+
+A hosted page has a URL you can revisit after an update. To build a static copy instead, review the public pages in the graph and choose **… → Export graph → HTML**. Inspect the exported site before putting it on a server.
+
+If your deployment uses a [custom publish server](https://docs.logseq.com/db/tools/hosting/), compare **Settings → Advanced → Publish Server URL** with the destination before publishing.
+
+# Inspect a graph from a terminal
+
+> List tasks and save a backup without changing the selection in the app.
+
+Source: https://docs.logseq.com/db/tools/cli/ · Markdown: https://docs.logseq.com/db/tools/cli/index.md
+
+## Identify the graph
+
+Install the CLI for your platform from [logseq releases](https://github.com/logseq/logseq/releases). Run `logseq --help` to check the installed command set and `logseq graph list` to find the exact graph name.
+
+The examples use a graph named **Field notes**. Substitute your own graph name, including the quotes if it contains a space.
+
+1. Check the graph with `logseq graph info -g "Field notes"`.
+2. List tasks with `logseq list task -g "Field notes"`. Add `--output json` if a program will read the result.
+3. Run `logseq graph backup create -g "Field notes"`. Check the result with `logseq graph backup list -g "Field notes"`.
+
+## Edit a practice graph
+
+Use `logseq graph create -g field-practice` with a new name. Create a page with `logseq upsert page -g field-practice --page "Equipment"`. Check it with `logseq show -g field-practice --page "Equipment"`.
+
+Use `logseq example upsert task` to inspect the current task format. Keep status in its own field. For hierarchy, pass a block tree using the format in `logseq upsert block --help`.
+
+## Export, validate and sync
+
+Inspect `logseq graph export --help` and `logseq graph import --help` before choosing a format. Run `logseq graph validate -g field-practice` on a test graph. For a connected graph, start with `logseq sync status --help`. Check the remote graph name before an upload or download.
+
+# Read the active desktop page over HTTP
+
+> Use the native app’s loopback server to test a local integration.
+
+Source: https://docs.logseq.com/db/tools/http/ · Markdown: https://docs.logseq.com/db/tools/http/index.md
+
+## Start the server
+
+Open **Settings → Developer**. Enable **HTTP API server**, then click its icon in the main window. Under **Authorization tokens**, create a token for your client. Check the host and port under **Server configurations**. The default local address is `127.0.0.1:12315`. Choose **Start server** and open a named page in the graph you intend to read.
+
+## Ask for the page
+
+Send a **POST** request to `http://127.0.0.1:12315/api` with the port shown in **Server configurations**. Use `Content-Type: application/json` and an `Authorization` header containing `Bearer`, a space and the token.
+
+Use this JSON request body.
+
+`{"method":"logseq.Editor.getCurrentPage","args":[]}`
+
+Compare the returned page with the one in the app. Open another page and repeat. If the request fails, check the server status, port and token. Stop the server when you finish.
+
+## Pick the right endpoint
+
+The desktop endpoint serves the open app. The Sync service has a separate REST API and graph-scoped personal access tokens. Check the server’s OpenAPI description for those routes. For terminal jobs on a named graph, use the [CLI](https://docs.logseq.com/db/tools/cli/).
+
+# Connect an MCP client to logseq
+
+> Verify the active graph with a read-only request before letting a client write.
+
+Source: https://docs.logseq.com/db/tools/mcp/ · Markdown: https://docs.logseq.com/db/tools/mcp/index.md
+
+## Configure the connection
+
+1. Open a practice graph. Under **Settings → Developer**, enable **MCP Server**. This also enables the [HTTP API server](https://docs.logseq.com/db/tools/http/).
+2. If your build has **Agent access**, select the source pane, grant **Read committed notes** and choose **Create and copy MCP token**. This token works only with MCP. For builds with server-wide tokens, use **Authorization tokens** in the [HTTP API server](https://docs.logseq.com/db/tools/http/) panel and limit testing to a practice graph. Use the MCP URL shown by logseq. With the default port the endpoint is `http://127.0.0.1:12315/mcp`.
+3. Choose Streamable HTTP in the client. Set the `Authorization` header to `Bearer` followed by a space and the token. Store the token in the client’s secret settings.
+
+## Verify the result
+
+Ask the client to find one uniquely named page and report its title without editing it. Compare the answer with logseq. Inspect the client’s list of available tools before requesting a write.
+
+With scoped access, enable **Propose edits for my approval**. Ask for one block on the practice page and inspect the proposed change in logseq before approving it. Check the destination and parent in logseq. If you no longer use the client, revoke its token and turn off the server.
+
+# Test a graph transformation on a copy
+
+> Use an export to inspect how tags, properties and nested blocks fit together.
+
+Source: https://docs.logseq.com/db/tools/scripts/ · Markdown: https://docs.logseq.com/db/tools/scripts/index.md
+
+## Start with a small example
+
+Create a page containing a tag, a property and a child block. Open **… → Export page → EDN**. Compare the export with the outline. Build EDN represents the data as maps and collections, including relationships that plain Markdown can omit.
+
+For several matching items, use **Export EDN** in a filtered [table view](https://docs.logseq.com/db/practice/views/). This copies the results to your clipboard. Inspect the selection before you process it. Keep identifiers intact when you mean to preserve references.
+
+## Test the round trip
+
+For a whole graph, choose **Export graph → EDN** and save the file. [Import the saved EDN](https://docs.logseq.com/db/manage/import/) under a different graph name. Compare the child order, tag membership and one property value. An EDN export doesn’t include attachment files. Keep a [ZIP backup](https://docs.logseq.com/db/manage/backup/) as well.
+
+For programmatic work, check the [nbb-logseq project](https://github.com/logseq/nbb-logseq) for supported DB versions or use the [CLI](https://docs.logseq.com/db/tools/cli/). Run a script against a disposable copy and inspect the result before touching a working graph.
+
+# Check a self-hosted Sync endpoint
+
+> Use a throwaway graph to verify uploads, downloads and attachments before moving working notes.
+
+Source: https://docs.logseq.com/db/tools/hosting/ · Markdown: https://docs.logseq.com/db/tools/hosting/index.md
+
+## Prepare the service
+
+Follow the [DB Sync service instructions](https://github.com/logseq/logseq/tree/refactor/lui/deps/db-sync) for the revision you deploy. For a source build, the Node adapter build command in `deps/db-sync` is `pnpm build:node-adapter`. The generated entry point is `worker/dist/node-adapter.js`.
+
+For a container deployment, check the image’s source revision, persistent data mount and external URL. Configure authentication and a persistent data directory before starting the service. Check the public base URL used to build attachment links.
+
+## Check both directions
+
+1. Open **Settings → Advanced → Sync Server URL**. The app sends authentication tokens to this server. Verify the HTTPS hostname and who operates it before signing in on either test device.
+2. Create a disposable graph on the first device. Add a unique sentence and a small image. [Enable Sync](https://docs.logseq.com/db/manage/sync/) for that graph.
+3. Download it on the second device. Check the sentence and open the image. Edit the sentence there and wait for the edit on the first device.
+
+If text arrives but files don’t, check the external asset URL and storage configuration. Verify persistence by reopening the test graph after a planned service restart.
+
+Publishing has a separate server URL. Changing Sync settings won’t redirect [published pages](https://docs.logseq.com/db/tools/publish/).
+
+# Turn a lecture into a review question
+
+> Find the lecture again from a concept page and practise one question from it.
+
+Source: https://docs.logseq.com/db/examples/student/ · Markdown: https://docs.logseq.com/db/examples/student/index.md
+
+[Download the student graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/student.zip) and [import the ZIP as a backup](https://docs.logseq.com/db/manage/import/) under a new name. Keep the PDF with the database by leaving the archive intact.
+
+## Trace one idea
+
+1. Open the **Lecture** tag. Choose a lecture from the table and follow its course link. The course page keeps the instructor and semester in one place.
+2. Return to the lecture and open its PDF. [Highlight a sentence](https://docs.logseq.com/db/organize/pdf/) you could explain to another student.
+3. Under the lecture, write a question about the sentence. Include a link to the concept, such as `[[Mitochondria]]`. Indent the answer one level below the question.
+
+[Open a lecture PDF and mark a passage · 0:22 · MP4](https://docs.logseq.com/db/media/ps-student-a.mp4)
+
+## Test yourself
+
+Add `#Card` to the question. Open [Flashcards](https://docs.logseq.com/db/practice/cards/) and try answering before you reveal the child block. Follow the concept link afterwards. Its linked references take you back to the question in context.
+
+[Reveal an answer and rate your recall · 0:16 · MP4](https://docs.logseq.com/db/media/ps-student-b.mp4)
+
+# Check a claim against a paper
+
+> Turn a marked passage into a note you can verify later.
+
+Source: https://docs.logseq.com/db/examples/researcher/ · Markdown: https://docs.logseq.com/db/examples/researcher/index.md
+
+[Download the research graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/researcher.zip) and [import the ZIP as a backup](https://docs.logseq.com/db/manage/import/) under a new name.
+
+## Find a paper
+
+Open the **Paper** tag. Sort by venue and inspect the authors and topic columns. To make a reading queue, [add a view](https://docs.logseq.com/db/practice/views/) and filter **paper-status** to unread. Keep the original view for finding papers you’ve finished.
+
+[Sort the paper library by a column · 0:16 · MP4](https://docs.logseq.com/db/media/ps-researcher-a.mp4)
+
+## Keep the evidence with the claim
+
+1. Search for **Attention Is All You Need** and open the paper page. Open its attached PDF.
+2. Mark a sentence that describes the model. Write your own one-sentence explanation under the [highlight](https://docs.logseq.com/db/organize/pdf/).
+3. In today’s journal, link to `[[Attention Is All You Need]]` and record what you want to test. Open the link and find your journal entry under linked references.
+4. Follow the highlight back to the PDF. Check whether the passage supports your explanation before you cite it.
+
+[Return from a highlight to the paper · 0:25 · MP4](https://docs.logseq.com/db/media/ps-researcher-b.mp4)
+
+# Check a character’s point of view
+
+> Compare a scene’s narrator with its outline before you move it to another chapter.
+
+Source: https://docs.logseq.com/db/examples/writer/ · Markdown: https://docs.logseq.com/db/examples/writer/index.md
+
+[Download the writer graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/writer.sqlite) and [import it as SQLite](https://docs.logseq.com/db/manage/import/) under a new name.
+
+## Follow a character into a scene
+
+1. Open **Character** and choose a character. Read their **role**, then follow a linked reference to a scene.
+2. Compare the **pov** and **setting** properties with the opening paragraph. Which details can this character see?
+3. Add a block for something the narrator notices. Indent a line of dialogue beneath it. [Move the parent block](https://docs.logseq.com/db/start/outline/) and check that the dialogue moves with it.
+
+[Trace a character through a scene and its outline · 0:30 · MP4](https://docs.logseq.com/db/media/ps-writer.mp4)
+
+## Find the next draft
+
+Open **Scene** and group by **scene-status**. Choose an unfinished scene and link it from a chapter page with `[[` followed by the scene title. Edit the scene through that link. The chapter still points to the same draft.
+
+# Follow a ticket through a sprint
+
+> Connect a stand-up note, reproduction steps and a follow-up task.
+
+Source: https://docs.logseq.com/db/examples/engineer/ · Markdown: https://docs.logseq.com/db/examples/engineer/index.md
+
+[Download the engineering graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/engineer.zip) and [import the ZIP as a backup](https://docs.logseq.com/db/manage/import/) under a new name.
+
+## Reconstruct the report
+
+1. [Search](https://docs.logseq.com/db/start/search/) for `PROJ-12`. Open the ticket and check its **area**, **owner** and **ticket-priority**.
+2. Read the reproduction steps. Under the step you want to check, add a child block with the result you observed.
+3. In your journal, type `[[PROJ-12` and choose the existing ticket. Add a [task](https://docs.logseq.com/db/start/tasks/) to repeat the test after the fix.
+
+[Follow a stand-up note to a ticket and sprint task · 0:30 · MP4](https://docs.logseq.com/db/media/ps-engineer.mp4)
+
+## Prepare the handoff
+
+Open **Ticket** and filter by the owner you just saw. Link the relevant tickets from the sprint meeting page. Put the sprint and attendees on the meeting. When priorities change, update the ticket once and check that its row in the table changes too.
+
+# Keep a reading log from your journal
+
+> Record a finished book once and find it by author or rating.
+
+Source: https://docs.logseq.com/db/examples/personal/ · Markdown: https://docs.logseq.com/db/examples/personal/index.md
+
+[Download the personal graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/personal.sqlite) and [import it as SQLite](https://docs.logseq.com/db/manage/import/) under a new name.
+
+## Finish a book
+
+Write `Finished [[Exhalation]]` in today’s journal. Follow the link to the existing book page. Change **reading-status** to the completed option and choose a **rating**. Write a sentence under the journal entry about the story you’d recommend.
+
+## Find a recommendation
+
+Open **Book** and sort by **rating**. Filter by **genre** to narrow the list. Open **Exhalation** and use its linked references to find the sentence you wrote. The rating belongs to the book and the dated reaction stays in the journal.
+
+[Sort the reading log and check an errand · 0:22 · MP4](https://docs.logseq.com/db/media/ps-personal.mp4)
+
+For a film, use **Movie** and keep the director on the film page. For an errand such as returning a library book, add a [deadline](https://docs.logseq.com/db/practice/deadlines/) to a task in your journal.

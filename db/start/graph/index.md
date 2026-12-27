@@ -9,7 +9,7 @@ description: "Give a project its own journal, pages and attachments."
 
 # Create a local DB graph
 
-A graph is the collection of notes Logseq opens together. Links, tags and search work within that graph. If you want to find a field recording alongside your other work, keep both in the same graph.
+A graph is the collection of notes logseq opens together. Links, tags and search work within that graph. If you want to find a field recording alongside your other work, keep both in the same graph.
 
 ## Start with an empty graph
 

@@ -1,0 +1,18 @@
+---
+title: "Repeat a weekly equipment check"
+description: "Keep one task and move its due date forward each time you finish."
+---
+
+## Set a repeat interval
+
+1. Create a test task called **Charge the recorder**. [Set a deadline](/db/practice/deadlines/) for the first check.
+2. Open the date again and enable **Repeat task**. Choose a weekly interval.
+3. Inspect the next date and the condition under **When**. Use **Status** and **Done** for a normal task.
+
+![Repeat settings appear next to the calendar, including the next date and the status that triggers it.](/db/media/deadline.webp)
+
+## Try it once
+
+Mark the test task **Done**. Check that the date advances and the task returns to **Todo**. That explains why the task may still appear in a query for unfinished work.
+
+If your team needs extra fields, create a tag that [extends Task](/db/reference/schema/). Keep shared task properties on **Task** and add equipment-specific fields on the child tag.

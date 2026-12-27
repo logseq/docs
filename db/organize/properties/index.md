@@ -28,4 +28,6 @@ On a second recording, pick **Microphone** from the property list. Put the secon
 
 For measurements such as duration in seconds, choose **Number** when you create the field. Use **Date** for the recording day if you logged it later.
 
+To compare both microphones, [sort the table by property](https://docs.logseq.com/db/practice/views/). To give every new recording the field, [set it up on the tag](https://docs.logseq.com/db/reference/schema/).
+
 Source: https://docs.logseq.com/db/organize/properties/index.mdx

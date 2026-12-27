@@ -1,0 +1,12 @@
+# Reference
+
+## Pages
+
+- [What changes in a DB graph?](https://docs.logseq.com/db/reference/changes/index.md) — Decide what to keep in Markdown and what to check when you switch.
+- [Move a file graph into a DB graph](https://docs.logseq.com/db/reference/migration/index.md) — Use a small set of known notes to check the conversion before you switch.
+- [Refer to a block or embed a branch](https://docs.logseq.com/db/reference/nodes/index.md) — Choose whether a second page needs the name, a single line or the entire outline.
+- [Group pages in the Library](https://docs.logseq.com/db/reference/library/index.md) — Give project pages a shared path while keeping their contents separate.
+- [Give every recording the same fields](https://docs.logseq.com/db/reference/schema/index.md) — Share a field across a tag and specialise it for a smaller group.
+- [Choose a command while writing](https://docs.logseq.com/db/reference/commands/index.md) — Find a slash command by what you want the block to do.
+- [Find and change a shortcut](https://docs.logseq.com/db/reference/shortcuts/index.md) — Check which command a key runs in your current setup.
+- [Find missing work and collect a useful bug report](https://docs.logseq.com/db/reference/faq/index.md) — Check the graph, the view and the original block before you try a restore.

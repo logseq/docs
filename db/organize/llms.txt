@@ -6,3 +6,5 @@
 - [Record a microphone as a property](https://docs.logseq.com/db/organize/properties/index.md) — Give the equipment name its own field so you can reuse it on the next recording.
 - [Show tasks on a project page](https://docs.logseq.com/db/organize/queries/index.md) — Put a live list beside your project notes and check it against a task you already know.
 - [Attach a recording to a note](https://docs.logseq.com/db/organize/assets/index.md) — Keep the audio file beside the observations you made at the pier.
+- [Keep a quote linked to its PDF](https://docs.logseq.com/db/organize/pdf/index.md) — Read a passage in your notes and return to the source page.
+- [Write and check a query](https://docs.logseq.com/db/organize/syntax/index.md) — Test one condition at a time against a block you can find by hand.

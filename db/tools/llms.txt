@@ -1,0 +1,11 @@
+# Tools
+
+## Pages
+
+- [Check a plugin against a DB graph](https://docs.logseq.com/db/tools/plugins/index.md) — Try a small example before depending on an extension in your main graph.
+- [Check what a reader can see](https://docs.logseq.com/db/tools/publish/index.md) — Share a page online and inspect the result outside your signed-in session.
+- [Inspect a graph from a terminal](https://docs.logseq.com/db/tools/cli/index.md) — List tasks and save a backup without changing the selection in the app.
+- [Read the active desktop page over HTTP](https://docs.logseq.com/db/tools/http/index.md) — Use the native app’s loopback server to test a local integration.
+- [Connect an MCP client to logseq](https://docs.logseq.com/db/tools/mcp/index.md) — Verify the active graph with a read-only request before letting a client write.
+- [Test a graph transformation on a copy](https://docs.logseq.com/db/tools/scripts/index.md) — Use an export to inspect how tags, properties and nested blocks fit together.
+- [Check a self-hosted Sync endpoint](https://docs.logseq.com/db/tools/hosting/index.md) — Use a throwaway graph to verify uploads, downloads and attachments before moving working notes.

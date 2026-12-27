@@ -1,13 +1,16 @@
-# Logseq DB
+# logseq
 
-> A field guide to Logseq DB graphs, from a first journal entry to a working project.
+> A field guide to logseq graphs, from a first journal entry to a working project.
 
 Full documentation (discoverable current pages, one document): https://docs.logseq.com/db/llms-full.txt
 
 ## Pages
 
-- [Logseq DB field guide](https://docs.logseq.com/db/index.md) — A notebook for a harbour recording project, from the first journal entry to the backup you take home.
+- [Learn logseq](https://docs.logseq.com/db/index.md) — Write a note in today’s journal and see it appear on a project page. Then try the same idea with your own notes.
 - [Start](https://docs.logseq.com/db/start/llms.txt)
 - [Organize](https://docs.logseq.com/db/organize/llms.txt)
 - [Practice](https://docs.logseq.com/db/practice/llms.txt)
 - [Manage](https://docs.logseq.com/db/manage/llms.txt)
+- [Reference](https://docs.logseq.com/db/reference/llms.txt)
+- [Tools](https://docs.logseq.com/db/tools/llms.txt)
+- [Examples](https://docs.logseq.com/db/examples/llms.txt)

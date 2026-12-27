@@ -24,4 +24,14 @@ Start on the computer with your latest notes. [Download a full backup](https://d
 
 Check that the graph is currently open and you are signed in with a Sync-enabled account. If the same name already appears under **Remote graphs**, [open that graph on the other device](https://docs.logseq.com/db/manage/devices/) and compare recent notes before deciding which copy to keep.
 
+## Start with a new graph
+
+After signing in, choose **Create db graph** and select **Use Logseq Sync?**. Check **Settings → Encryption** and store your encryption password somewhere you can reach from your other devices.
+
+A forced password reset makes existing encrypted data on the server unreadable. Make a local backup of every affected graph before a reset. You’ll need a working local copy to upload each graph again.
+
+Keep the live database out of file-sync folders. To move an offline copy, sync a completed [ZIP backup](https://docs.logseq.com/db/manage/backup/) instead.
+
+For real-time collaboration, [invite someone to the shared graph](https://docs.logseq.com/db/manage/collaborate/) using their own account.
+
 Source: https://docs.logseq.com/db/manage/sync/index.mdx

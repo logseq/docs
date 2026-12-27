@@ -27,4 +27,8 @@ Say the answer, then press **S** or click **Show answers**. Choose **Again** if 
 
 The times shown are for this review. If the queue is empty, open the **Card** tag and check the **Due** column before creating the card again.
 
+[Reveal a card and rate the answer · 0:20 · MP4](https://docs.logseq.com/db/media/08-flashcard-review.mp4)
+
+For a question you can trace back to the original slides, try the [course notes exercise](https://docs.logseq.com/db/examples/student/).
+
 Source: https://docs.logseq.com/db/practice/cards/index.mdx

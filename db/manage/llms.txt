@@ -7,3 +7,4 @@
 - [Send someone one page](https://docs.logseq.com/db/manage/share/index.md) — Share the session notes without sending your whole graph.
 - [Sync an existing local graph](https://docs.logseq.com/db/manage/sync/index.md) — Identify the copy you want to upload before you connect another device.
 - [Open a synced graph on another computer](https://docs.logseq.com/db/manage/devices/index.md) — Check that both devices show the same note before you continue editing.
+- [Invite someone to a shared graph](https://docs.logseq.com/db/manage/collaborate/index.md) — Check who can edit the graph and confirm that both people see the same change.

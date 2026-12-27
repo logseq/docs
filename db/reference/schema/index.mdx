@@ -1,0 +1,24 @@
+---
+title: "Give every recording the same fields"
+description: "Share a field across a tag and specialise it for a smaller group."
+---
+
+## Add fields to a tag
+
+Open the **Recording** tag page and choose **Add tag property**. Select the existing **Microphone** property. Add a second property, **Location**, with type **Node** if you want to link each location to its page. Open a tagged block and check the fields there.
+
+![The microphone property type picker offers Text, Number, Date, DateTime, Checkbox, URL, Node and Asset.](/db/media/field.webp)
+
+Use **DateTime** for an exact start time, **Date** for a day, **URL** for a source, **Asset** for a file and **Checkbox** for a yes-or-no answer. Choose **Multiple values** where available if a recording uses several microphones.
+
+## Keep spelling consistent
+
+For a short list such as **Indoor**, **Street** and **Water**, create a Text property called **Setting**. Open its configuration and add those values as choices. If values already exist, review the proposed choices for near-duplicates. Set a default only when it’s correct for most new recordings.
+
+You can reorder choices, give them descriptions and limit which choices a particular tag offers. Check **UI position**, **Hide by default** and **Hide empty value** if a field exists in the table but seems to be missing on the block.
+
+## Inherit the shared fields
+
+Create a tag called **Underwater**. On its tag page, set **Extends** to **Recording**. Add a Number property called **Depth in metres** to **Underwater**. Tag a test block **Underwater** and check for both the shared fields and depth.
+
+Use **Apply template to tags** on a [template block](/db/practice/templates/) to give new recordings a standard set of child blocks as well.

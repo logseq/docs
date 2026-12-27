@@ -27,4 +27,6 @@ If another note folds up too, click that note and press **Shift + Tab** to move 
 
 You can now [review this pair as a flashcard](https://docs.logseq.com/db/practice/cards/).
 
+[Fold a branch and return through the breadcrumb · 0:15 · MP4](https://docs.logseq.com/db/media/07-outliner-ops.mp4)
+
 Source: https://docs.logseq.com/db/start/outline/index.mdx

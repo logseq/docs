@@ -27,4 +27,6 @@ Open **Pages** in the left sidebar. Scan **Page name** and **Updated At**. You c
 
 If both searches come up empty, check the graph name in the sidebar. [Switch graphs](https://docs.logseq.com/db/start/graph/) before recreating a missing page.
 
+[Find a block by typing part of a title · 0:19 · MP4](https://docs.logseq.com/db/media/05-cmdk-search.mp4)
+
 Source: https://docs.logseq.com/db/start/search/index.mdx

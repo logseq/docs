@@ -29,4 +29,6 @@ Search for the **Task** tag and open it. Find the reminder by name. Its **Status
 
 When you return it, [mark the task done](https://docs.logseq.com/db/start/tasks/).
 
+[Change the status of an errand · 0:18 · MP4](https://docs.logseq.com/db/media/03-task-states.mp4)
+
 Source: https://docs.logseq.com/db/practice/deadlines/index.mdx
