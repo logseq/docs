@@ -31,3 +31,4 @@ jobs:
           clean-exclude: |
             CNAME
             .nojekyll
+            /db/
