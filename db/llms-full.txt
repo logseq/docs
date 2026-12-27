@@ -1077,7 +1077,7 @@ Publishing has a separate server URL. Changing Sync settings won’t redirect [p
 
 Source: https://docs.logseq.com/db/examples/student/ · Markdown: https://docs.logseq.com/db/examples/student/index.md
 
-[Download the student graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/student.zip) and [import the ZIP as a backup](https://docs.logseq.com/db/manage/import/) under a new name. Keep the PDF with the database by leaving the archive intact.
+For a manual import, [download the student graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/student.zip) and [import the ZIP as a backup](https://docs.logseq.com/db/manage/import/) under a new name. Keep the PDF with the database by leaving the archive intact.
 
 ## Trace one idea
 
@@ -1099,7 +1099,7 @@ Add `#Card` to the question. Open [Flashcards](https://docs.logseq.com/db/practi
 
 Source: https://docs.logseq.com/db/examples/researcher/ · Markdown: https://docs.logseq.com/db/examples/researcher/index.md
 
-[Download the research graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/researcher.zip) and [import the ZIP as a backup](https://docs.logseq.com/db/manage/import/) under a new name.
+For a manual import, [download the research graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/researcher.zip) and [import the ZIP as a backup](https://docs.logseq.com/db/manage/import/) under a new name.
 
 ## Find a paper
 
@@ -1122,7 +1122,7 @@ Open the **Paper** tag. Sort by venue and inspect the authors and topic columns.
 
 Source: https://docs.logseq.com/db/examples/writer/ · Markdown: https://docs.logseq.com/db/examples/writer/index.md
 
-[Download the writer graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/writer.sqlite) and [import it as SQLite](https://docs.logseq.com/db/manage/import/) under a new name.
+For a manual import, [download the writer graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/writer.sqlite) and [import it as SQLite](https://docs.logseq.com/db/manage/import/) under a new name.
 
 ## Follow a character into a scene
 
@@ -1142,7 +1142,7 @@ Open **Scene** and group by **scene-status**. Choose an unfinished scene and lin
 
 Source: https://docs.logseq.com/db/examples/engineer/ · Markdown: https://docs.logseq.com/db/examples/engineer/index.md
 
-[Download the engineering graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/engineer.zip) and [import the ZIP as a backup](https://docs.logseq.com/db/manage/import/) under a new name.
+For a manual import, [download the engineering graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/engineer.zip) and [import the ZIP as a backup](https://docs.logseq.com/db/manage/import/) under a new name.
 
 ## Reconstruct the report
 
@@ -1162,7 +1162,7 @@ Open **Ticket** and filter by the owner you just saw. Link the relevant tickets 
 
 Source: https://docs.logseq.com/db/examples/personal/ · Markdown: https://docs.logseq.com/db/examples/personal/index.md
 
-[Download the personal graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/personal.sqlite) and [import it as SQLite](https://docs.logseq.com/db/manage/import/) under a new name.
+For a manual import, [download the personal graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/personal.sqlite) and [import it as SQLite](https://docs.logseq.com/db/manage/import/) under a new name.
 
 ## Finish a book
 

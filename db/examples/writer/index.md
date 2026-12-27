@@ -9,7 +9,7 @@ description: "Compare a scene’s narrator with its outline before you move it t
 
 # Check a character’s point of view
 
-[Download the writer graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/writer.sqlite) and [import it as SQLite](https://docs.logseq.com/db/manage/import/) under a new name.
+For a manual import, [download the writer graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/writer.sqlite) and [import it as SQLite](https://docs.logseq.com/db/manage/import/) under a new name.
 
 ## Follow a character into a scene
 

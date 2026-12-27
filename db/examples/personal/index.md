@@ -9,7 +9,7 @@ description: "Record a finished book once and find it by author or rating."
 
 # Keep a reading log from your journal
 
-[Download the personal graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/personal.sqlite) and [import it as SQLite](https://docs.logseq.com/db/manage/import/) under a new name.
+For a manual import, [download the personal graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/personal.sqlite) and [import it as SQLite](https://docs.logseq.com/db/manage/import/) under a new name.
 
 ## Finish a book
 

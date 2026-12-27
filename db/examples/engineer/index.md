@@ -9,7 +9,7 @@ description: "Connect a stand-up note, reproduction steps and a follow-up task."
 
 # Follow a ticket through a sprint
 
-[Download the engineering graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/engineer.zip) and [import the ZIP as a backup](https://docs.logseq.com/db/manage/import/) under a new name.
+For a manual import, [download the engineering graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/engineer.zip) and [import the ZIP as a backup](https://docs.logseq.com/db/manage/import/) under a new name.
 
 ## Reconstruct the report
 

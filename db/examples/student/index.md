@@ -9,7 +9,7 @@ description: "Find the lecture again from a concept page and practise one questi
 
 # Turn a lecture into a review question
 
-[Download the student graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/student.zip) and [import the ZIP as a backup](https://docs.logseq.com/db/manage/import/) under a new name. Keep the PDF with the database by leaving the archive intact.
+For a manual import, [download the student graph](https://raw.githubusercontent.com/logseq/docs/c3b764cdd5b7bd29e63d7482694e4d9a7c496101/site/public/demo-graphs/student.zip) and [import the ZIP as a backup](https://docs.logseq.com/db/manage/import/) under a new name. Keep the PDF with the database by leaving the archive intact.
 
 ## Trace one idea
 
